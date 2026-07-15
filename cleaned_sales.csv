@@ -1,0 +1,1001 @@
+OrderID,OrderDate,Customer,City,State,Category,Product,Quantity,Price,Discount,Sales,Profit,ShippingMode,PaymentMethod,Returned,Month,Year
+1001,2025-11-24,Sneha,Bengaluru,Karnataka,Office Supplies,Pen,4,12086,209,48135,11016.84,Same Day,UPI,No,November,2025
+1002,2025-08-05,Anita,Bengaluru,Karnataka,Electronics,Mobile,4,34618,1628,136844,32503.78,Same Day,Cash,No,August,2025
+1003,2025-04-23,Pooja,Kochi,Kerala,Furniture,Chair,3,28696,2276,83812,9571.79,Express,UPI,No,April,2025
+1004,2025-07-14,Sneha,Pune,Maharashtra,Furniture,Cupboard,5,3847,470,18765,3714.91,Express,UPI,No,July,2025
+1005,2025-05-31,Manoj,Pune,Maharashtra,Office Supplies,Notebook,2,12685,592,24778,7352.84,Standard,UPI,No,May,2025
+1006,2025-05-23,Pooja,Pune,Maharashtra,Electronics,Tablet,6,15230,292,91088,19493.64,Standard,Cash,No,May,2025
+1007,2025-03-25,Pooja,Kolkata,West Bengal,Furniture,Bed,9,22252,3147,197121,49422.17,Standard,UPI,No,March,2025
+1008,2025-07-25,Asha,Mumbai,Maharashtra,Electronics,Keyboard,6,15434,1879,90725,10109.65,Standard,Credit Card,No,July,2025
+1009,2025-10-03,Asha,Kochi,Kerala,Furniture,Cupboard,7,15373,2087,105524,19899.03,Standard,UPI,No,October,2025
+1010,2025-11-18,Priya,Kolkata,West Bengal,Office Supplies,Notebook,7,8689,514,60309,17708.97,Standard,UPI,No,November,2025
+1011,2025-05-17,Meena,Mumbai,Maharashtra,Furniture,Desk,3,1212,67,3569,1048.63,Standard,Cash,No,May,2025
+1012,2025-11-17,Vinay,Jaipur,Rajasthan,Office Supplies,Notebook,3,8857,1086,25485,7188.52,Same Day,Debit Card,No,November,2025
+1013,2025-01-10,Sneha,Pune,Maharashtra,Furniture,Table,1,38182,701,37481,9033.66,Standard,Cash,No,January,2025
+1014,2025-03-07,Ajay,Jaipur,Rajasthan,Electronics,Tablet,9,58675,3295,524780,124293.5,Express,Debit Card,No,March,2025
+1015,2025-09-22,Pooja,Mumbai,Maharashtra,Electronics,Mobile,2,23656,2268,45044,5883.88,Standard,UPI,No,September,2025
+1016,2025-12-29,Anita,Chennai,Tamil Nadu,Electronics,Laptop,6,6143,285,36573,8308.48,Standard,Cash,No,December,2025
+1017,2025-10-20,Swathi,Ahmedabad,Gujarat,Electronics,Headphones,8,54420,772,434588,44034.53,Express,Debit Card,No,October,2025
+1018,2025-07-30,Pooja,Bengaluru,Karnataka,Office Supplies,Printer,2,11951,694,23208,5944.27,Standard,Credit Card,No,July,2025
+1019,2025-04-08,Naveen,Ahmedabad,Gujarat,Electronics,Monitor,3,19754,308,58954,10463.67,Same Day,UPI,Yes,April,2025
+1020,2025-11-30,Naveen,Bengaluru,Karnataka,Electronics,Headphones,4,12399,985,48611,6174.78,Express,UPI,No,November,2025
+1021,2025-07-14,Rahul,Kolkata,West Bengal,Furniture,Desk,5,37422,3986,183124,20886.26,Express,Credit Card,Yes,July,2025
+1022,2025-10-24,Naveen,Bengaluru,Karnataka,Office Supplies,Pen,1,7831,1029,6802,1919.97,Same Day,Credit Card,Yes,October,2025
+1023,2025-09-18,Kiran,Hyderabad,Telangana,Electronics,Keyboard,2,45750,982,90518,25992.35,Same Day,Credit Card,No,September,2025
+1024,2025-11-01,Anita,Kochi,Kerala,Electronics,Monitor,10,38542,2136,383284,47886.36,Same Day,Debit Card,No,November,2025
+1025,2025-05-16,Kavya,Hyderabad,Telangana,Office Supplies,Printer,5,12338,148,61542,5049.48,Same Day,Cash,No,May,2025
+1026,2025-02-07,Naveen,Chennai,Tamil Nadu,Office Supplies,Pen,3,14425,1000,42275,6818.79,Standard,Net Banking,No,February,2025
+1027,2025-12-27,Vinay,Kochi,Kerala,Office Supplies,Printer,1,4925,679,4246,436.44,Standard,Debit Card,No,December,2025
+1028,2025-02-24,Naveen,Hyderabad,Telangana,Furniture,Sofa,10,23471,2815,231895,50908.45,Express,Cash,No,February,2025
+1029,2025-05-09,Anita,Mumbai,Maharashtra,Office Supplies,Pen,5,5484,789,26631,2896.93,Express,Credit Card,No,May,2025
+1030,2025-10-10,Ramesh,Jaipur,Rajasthan,Electronics,Laptop,2,59375,590,118160,31148.26,Same Day,Cash,No,October,2025
+1031,2025-08-09,Arjun,Bengaluru,Karnataka,Furniture,Sofa,1,14767,1022,13745,3116.34,Express,Cash,No,August,2025
+1032,2025-11-14,Arjun,Chennai,Tamil Nadu,Electronics,Headphones,3,59264,2938,174854,42322.39,Express,Net Banking,No,November,2025
+1033,2025-05-17,Priya,Mumbai,Maharashtra,Furniture,Chair,8,14079,1885,110747,17378.96,Standard,Credit Card,Yes,May,2025
+1034,2025-12-04,Ravi,Kolkata,West Bengal,Furniture,Sofa,2,19292,2627,35957,6906.23,Same Day,Cash,No,December,2025
+1035,2025-01-15,Sneha,Delhi,Delhi,Electronics,Keyboard,5,4007,444,19591,3057.2,Express,Net Banking,No,January,2025
+1036,2025-09-19,Sneha,Kolkata,West Bengal,Office Supplies,Notebook,5,47,3,232,37.15,Standard,Debit Card,No,September,2025
+1037,2025-06-10,Sneha,Delhi,Delhi,Office Supplies,Pen,7,11443,605,79496,16055.87,Standard,Net Banking,No,June,2025
+1038,2025-12-13,Priya,Kochi,Kerala,Office Supplies,Pen,7,4998,293,34693,4379.65,Same Day,Cash,No,December,2025
+1039,2025-08-27,Pooja,Ahmedabad,Gujarat,Office Supplies,Notebook,9,10814,173,97153,13837.79,Same Day,Cash,No,August,2025
+1040,2025-02-17,Deepa,Delhi,Delhi,Electronics,Headphones,4,11156,501,44123,13080.97,Same Day,UPI,No,February,2025
+1041,2025-08-01,Swathi,Chennai,Tamil Nadu,Office Supplies,Printer,7,4017,151,27968,6274.14,Standard,UPI,No,August,2025
+1042,2025-04-23,Priya,Jaipur,Rajasthan,Furniture,Chair,9,8953,273,80304,20582.85,Same Day,Cash,No,April,2025
+1043,2025-11-01,Meena,Ahmedabad,Gujarat,Office Supplies,Printer,9,7325,325,65600,15980.44,Express,Net Banking,No,November,2025
+1044,2025-05-07,Asha,Jaipur,Rajasthan,Furniture,Bed,4,29827,2340,116968,15391.65,Express,Debit Card,No,May,2025
+1045,2025-02-11,Arjun,Hyderabad,Telangana,Electronics,Monitor,3,47795,3398,139987,23751.85,Same Day,Net Banking,No,February,2025
+1046,2025-02-01,Ravi,Kolkata,West Bengal,Furniture,Cupboard,1,38728,3907,34821,2830.85,Express,Debit Card,No,February,2025
+1047,2025-08-03,Naveen,Jaipur,Rajasthan,Office Supplies,Notebook,8,7160,994,56286,4862.29,Express,Net Banking,No,August,2025
+1048,2025-08-28,Arjun,Kochi,Kerala,Office Supplies,Notebook,7,10882,55,76119,7495.32,Express,Credit Card,No,August,2025
+1049,2025-04-04,Anita,Delhi,Delhi,Furniture,Sofa,4,22420,3117,86563,23676.78,Express,Net Banking,No,April,2025
+1050,2025-02-11,Ajay,Bengaluru,Karnataka,Office Supplies,Printer,1,10671,140,10531,2652.46,Same Day,UPI,Yes,February,2025
+1051,2025-05-07,Ravi,Bengaluru,Karnataka,Office Supplies,Notebook,4,10988,234,43718,8921.68,Standard,Net Banking,No,May,2025
+1052,2025-07-08,Priya,Kochi,Kerala,Office Supplies,Printer,2,5116,110,10122,2098.4,Express,Cash,No,July,2025
+1053,2025-07-23,Ravi,Mumbai,Maharashtra,Office Supplies,Printer,4,13951,495,55309,14113.2,Same Day,UPI,No,July,2025
+1054,2025-09-30,Ramesh,Pune,Maharashtra,Electronics,Keyboard,6,2329,250,13724,1416.57,Express,Net Banking,No,September,2025
+1055,2025-08-11,Priya,Jaipur,Rajasthan,Office Supplies,Pen,10,12711,990,126120,22988.17,Same Day,Cash,No,August,2025
+1056,2025-06-15,Deepa,Mumbai,Maharashtra,Furniture,Desk,4,31455,3104,122716,18899.15,Express,Debit Card,No,June,2025
+1057,2025-09-07,Ravi,Pune,Maharashtra,Furniture,Sofa,5,19105,41,95484,18491.24,Standard,UPI,No,September,2025
+1058,2025-07-28,Ajay,Jaipur,Rajasthan,Electronics,Mouse,8,43829,6495,344137,28836.45,Express,Credit Card,No,July,2025
+1059,2025-12-21,Deepa,Delhi,Delhi,Office Supplies,Printer,6,8718,704,51604,8959.01,Same Day,Cash,No,December,2025
+1060,2025-06-30,Pooja,Delhi,Delhi,Furniture,Sofa,4,13621,244,54240,13203.85,Same Day,Credit Card,No,June,2025
+1061,2025-04-21,Ajay,Delhi,Delhi,Office Supplies,Printer,9,1667,213,14790,1814.82,Standard,Debit Card,No,April,2025
+1062,2025-06-04,Rahul,Jaipur,Rajasthan,Electronics,Tablet,1,5073,714,4359,1254.08,Same Day,Net Banking,No,June,2025
+1063,2025-01-07,Swathi,Delhi,Delhi,Furniture,Desk,8,13082,517,104139,29891.43,Express,UPI,No,January,2025
+1064,2025-07-25,Ajay,Mumbai,Maharashtra,Office Supplies,Printer,1,13309,1152,12157,3511.03,Standard,Credit Card,No,July,2025
+1065,2025-10-13,Ramesh,Kochi,Kerala,Office Supplies,Printer,4,6252,461,24547,6869.99,Express,Cash,No,October,2025
+1066,2025-06-06,Swathi,Kochi,Kerala,Electronics,Keyboard,2,51486,1728,101244,13994.16,Standard,Credit Card,No,June,2025
+1067,2025-03-30,Naveen,Mumbai,Maharashtra,Electronics,Laptop,7,31024,2385,214783,18724.95,Express,Debit Card,No,March,2025
+1068,2025-02-06,Deepa,Delhi,Delhi,Office Supplies,Printer,4,8942,460,35308,7855.31,Express,Credit Card,No,February,2025
+1069,2025-01-31,Priya,Delhi,Delhi,Office Supplies,Printer,10,2057,239,20331,4706.81,Same Day,Net Banking,No,January,2025
+1070,2025-09-14,Naveen,Ahmedabad,Gujarat,Furniture,Chair,10,29313,2640,290490,61821.21,Standard,UPI,No,September,2025
+1071,2025-12-12,Swathi,Kochi,Kerala,Electronics,Headphones,5,39264,1435,194885,35763.38,Same Day,Net Banking,No,December,2025
+1072,2025-04-03,Swathi,Kolkata,West Bengal,Office Supplies,Pen,2,6710,341,13079,1970.13,Standard,Credit Card,No,April,2025
+1073,2025-07-30,Ajay,Delhi,Delhi,Office Supplies,Pen,9,1462,80,13078,1772.43,Standard,Net Banking,No,July,2025
+1074,2025-01-01,Naveen,Ahmedabad,Gujarat,Furniture,Chair,4,24709,3098,95738,18158.48,Express,UPI,No,January,2025
+1075,2025-05-17,Naveen,Hyderabad,Telangana,Furniture,Desk,8,2891,311,22817,5837.71,Same Day,Credit Card,No,May,2025
+1076,2025-10-10,Rahul,Jaipur,Rajasthan,Furniture,Chair,4,8435,240,33500,7453.62,Standard,Net Banking,No,October,2025
+1077,2025-09-18,Asha,Kolkata,West Bengal,Furniture,Desk,4,37127,3142,145366,17725.1,Same Day,Cash,No,September,2025
+1078,2025-02-05,Asha,Kolkata,West Bengal,Furniture,Cupboard,5,1168,76,5764,1523.11,Same Day,Net Banking,No,February,2025
+1079,2025-08-17,Naveen,Ahmedabad,Gujarat,Furniture,Sofa,9,36614,3730,325796,92925.98,Standard,Credit Card,No,August,2025
+1080,2025-07-16,Deepa,Kolkata,West Bengal,Electronics,Tablet,8,47717,5436,376300,95703.1,Same Day,Credit Card,No,July,2025
+1081,2025-01-19,Arjun,Jaipur,Rajasthan,Office Supplies,Pen,2,1653,134,3172,889.1,Standard,Credit Card,No,January,2025
+1082,2025-12-02,Arjun,Mumbai,Maharashtra,Furniture,Sofa,6,27049,328,161966,43307.82,Same Day,Cash,No,December,2025
+1083,2025-06-12,Ajay,Jaipur,Rajasthan,Electronics,Keyboard,2,16885,370,33400,5860.82,Standard,UPI,No,June,2025
+1084,2025-03-27,Vinay,Bengaluru,Karnataka,Electronics,Tablet,1,20726,1764,18962,2124.22,Same Day,Net Banking,No,March,2025
+1085,2025-12-16,Priya,Hyderabad,Telangana,Electronics,Laptop,10,58571,3945,581765,110236.79,Same Day,Credit Card,No,December,2025
+1086,2025-08-25,Asha,Ahmedabad,Gujarat,Furniture,Bed,1,31490,2356,29134,6673.85,Standard,UPI,No,August,2025
+1087,2025-06-26,Swathi,Delhi,Delhi,Office Supplies,Pen,5,3283,196,16219,4342.37,Standard,Credit Card,No,June,2025
+1088,2025-10-20,Suresh,Kochi,Kerala,Furniture,Bed,5,26939,33,134662,27538.97,Same Day,UPI,No,October,2025
+1089,2025-09-12,Vinay,Chennai,Tamil Nadu,Office Supplies,Pen,4,10192,513,40255,9222.75,Same Day,Credit Card,No,September,2025
+1090,2025-11-18,Anita,Delhi,Delhi,Furniture,Chair,10,9612,604,95516,14506.8,Express,Credit Card,No,November,2025
+1091,2025-03-09,Naveen,Pune,Maharashtra,Office Supplies,Printer,5,4230,493,20657,6048.88,Express,Debit Card,No,March,2025
+1092,2025-08-28,Kiran,Hyderabad,Telangana,Electronics,Headphones,7,56926,1479,397003,100818.92,Standard,Debit Card,No,August,2025
+1093,2025-03-05,Pooja,Pune,Maharashtra,Office Supplies,Printer,5,13494,1307,66163,18979.8,Standard,Credit Card,No,March,2025
+1094,2025-01-13,Manoj,Jaipur,Rajasthan,Furniture,Cupboard,4,5142,475,20093,5627.35,Express,Net Banking,No,January,2025
+1095,2025-03-13,Anita,Bengaluru,Karnataka,Furniture,Desk,2,16387,2201,30573,3358.32,Express,Debit Card,No,March,2025
+1096,2025-08-03,Swathi,Hyderabad,Telangana,Furniture,Bed,2,33069,3343,62795,17996.52,Express,UPI,No,August,2025
+1097,2025-04-22,Pooja,Ahmedabad,Gujarat,Electronics,Headphones,6,8011,734,47332,4417.07,Express,Credit Card,No,April,2025
+1098,2025-08-21,Kiran,Chennai,Tamil Nadu,Office Supplies,Printer,10,12910,683,128417,17154.61,Standard,Cash,No,August,2025
+1099,2025-02-05,Naveen,Chennai,Tamil Nadu,Office Supplies,Notebook,4,12941,1844,49920,10538.91,Express,Credit Card,No,February,2025
+1100,2025-10-04,Asha,Hyderabad,Telangana,Electronics,Mouse,1,10137,487,9650,2022.13,Standard,Credit Card,No,October,2025
+1101,2025-01-27,Arjun,Kolkata,West Bengal,Office Supplies,Notebook,2,12767,741,24793,4782.88,Standard,Net Banking,No,January,2025
+1102,2025-04-24,Manoj,Bengaluru,Karnataka,Office Supplies,Printer,9,10560,63,94977,8869.1,Express,Net Banking,No,April,2025
+1103,2025-12-18,Sneha,Ahmedabad,Gujarat,Office Supplies,Pen,2,9986,303,19669,1857.74,Express,Cash,No,December,2025
+1104,2025-10-08,Meena,Kolkata,West Bengal,Office Supplies,Printer,5,9939,881,48814,4970.21,Same Day,UPI,No,October,2025
+1105,2025-04-21,Ramesh,Ahmedabad,Gujarat,Electronics,Monitor,6,55725,6815,327535,78777.0,Express,Net Banking,No,April,2025
+1106,2025-12-07,Asha,Pune,Maharashtra,Electronics,Mouse,8,5899,87,47105,4734.55,Standard,Debit Card,No,December,2025
+1107,2025-10-12,Anita,Kochi,Kerala,Office Supplies,Printer,6,6750,362,40138,10925.31,Express,UPI,No,October,2025
+1108,2025-11-04,Vinay,Pune,Maharashtra,Electronics,Keyboard,9,15442,1975,137003,17719.13,Standard,Debit Card,No,November,2025
+1109,2025-07-08,Sneha,Delhi,Delhi,Office Supplies,Notebook,7,12593,1676,86475,18745.98,Same Day,Cash,Yes,July,2025
+1110,2025-11-08,Asha,Bengaluru,Karnataka,Electronics,Tablet,5,23770,743,118107,32050.67,Same Day,Net Banking,No,November,2025
+1111,2025-03-14,Rahul,Mumbai,Maharashtra,Office Supplies,Printer,4,7452,698,29110,3336.88,Express,Debit Card,No,March,2025
+1112,2025-11-02,Kiran,Bengaluru,Karnataka,Electronics,Mobile,10,4761,453,47157,10639.87,Express,Cash,No,November,2025
+1113,2025-08-01,Asha,Chennai,Tamil Nadu,Office Supplies,Notebook,6,4660,694,27266,6251.19,Express,Cash,No,August,2025
+1114,2025-01-24,Deepa,Kolkata,West Bengal,Office Supplies,Notebook,1,3480,140,3340,828.71,Express,Debit Card,No,January,2025
+1115,2025-01-04,Ajay,Kolkata,West Bengal,Electronics,Mobile,7,36403,4577,250244,65898.74,Express,UPI,No,January,2025
+1116,2025-01-22,Ramesh,Bengaluru,Karnataka,Furniture,Chair,6,29133,3313,171485,40485.85,Express,Debit Card,No,January,2025
+1117,2025-07-27,Rahul,Pune,Maharashtra,Electronics,Headphones,10,31652,3577,312943,83176.04,Standard,Net Banking,No,July,2025
+1118,2025-07-25,Divya,Mumbai,Maharashtra,Furniture,Sofa,6,22827,688,136274,13191.8,Same Day,UPI,No,July,2025
+1119,2025-09-19,Ravi,Pune,Maharashtra,Furniture,Bed,3,7737,524,22687,2799.57,Same Day,Credit Card,No,September,2025
+1120,2025-04-01,Ajay,Ahmedabad,Gujarat,Office Supplies,Printer,8,10554,1301,83131,24692.99,Express,Debit Card,No,April,2025
+1121,2025-08-14,Kiran,Ahmedabad,Gujarat,Furniture,Bed,5,19001,230,94775,14920.17,Standard,Debit Card,No,August,2025
+1122,2025-08-20,Anita,Bengaluru,Karnataka,Furniture,Sofa,2,6917,787,13047,2371.9,Same Day,UPI,No,August,2025
+1123,2025-10-20,Ravi,Pune,Maharashtra,Office Supplies,Pen,9,7401,211,66398,17158.09,Express,UPI,No,October,2025
+1124,2025-11-27,Priya,Bengaluru,Karnataka,Electronics,Mouse,8,30297,1300,241076,38586.03,Express,Net Banking,No,November,2025
+1125,2025-06-23,Manoj,Bengaluru,Karnataka,Office Supplies,Printer,6,1568,142,9266,2124.17,Express,Debit Card,No,June,2025
+1126,2025-03-18,Meena,Mumbai,Maharashtra,Office Supplies,Printer,3,10768,1430,30874,6967.33,Standard,Cash,No,March,2025
+1127,2025-06-08,Naveen,Kolkata,West Bengal,Office Supplies,Pen,3,1551,165,4488,1021.02,Same Day,Debit Card,Yes,June,2025
+1128,2025-07-05,Vinay,Hyderabad,Telangana,Electronics,Tablet,8,14083,634,112030,10864.26,Standard,Cash,No,July,2025
+1129,2025-09-27,Anita,Pune,Maharashtra,Office Supplies,Notebook,10,2678,92,26688,7016.17,Same Day,Credit Card,No,September,2025
+1130,2025-01-23,Ramesh,Pune,Maharashtra,Office Supplies,Printer,4,12347,1533,47855,12080.33,Standard,Cash,No,January,2025
+1131,2025-06-08,Ajay,Chennai,Tamil Nadu,Furniture,Bed,10,31256,2308,310252,77931.36,Same Day,Cash,No,June,2025
+1132,2025-03-24,Ravi,Kochi,Kerala,Electronics,Headphones,5,4919,380,24215,4891.4,Standard,Cash,No,March,2025
+1133,2025-05-26,Kiran,Hyderabad,Telangana,Furniture,Desk,9,29670,1818,265212,68868.85,Express,UPI,No,May,2025
+1134,2025-01-28,Kavya,Jaipur,Rajasthan,Furniture,Table,7,25570,115,178875,26851.05,Standard,Debit Card,No,January,2025
+1135,2025-03-12,Anita,Delhi,Delhi,Furniture,Bed,3,31743,43,95186,26584.37,Standard,Debit Card,No,March,2025
+1136,2025-03-18,Naveen,Kochi,Kerala,Office Supplies,Pen,2,3913,308,7518,802.97,Standard,Net Banking,No,March,2025
+1137,2025-08-23,Kiran,Mumbai,Maharashtra,Furniture,Cupboard,9,34775,1981,310994,74041.37,Express,Net Banking,Yes,August,2025
+1138,2025-11-11,Suresh,Chennai,Tamil Nadu,Office Supplies,Pen,3,8596,738,25050,2376.98,Same Day,Cash,No,November,2025
+1139,2025-09-17,Naveen,Bengaluru,Karnataka,Furniture,Desk,1,26354,1038,25316,6187.47,Express,UPI,No,September,2025
+1140,2025-05-04,Sneha,Kochi,Kerala,Office Supplies,Pen,3,8965,693,26202,6785.58,Standard,Net Banking,No,May,2025
+1141,2025-11-20,Priya,Hyderabad,Telangana,Electronics,Mouse,8,3923,44,31340,7961.74,Standard,Debit Card,No,November,2025
+1142,2025-09-21,Kavya,Jaipur,Rajasthan,Furniture,Sofa,1,13524,731,12793,3449.89,Standard,Debit Card,No,September,2025
+1143,2025-03-05,Suresh,Kolkata,West Bengal,Furniture,Bed,8,23219,2032,183720,42669.9,Express,Cash,No,March,2025
+1144,2025-02-12,Ramesh,Mumbai,Maharashtra,Furniture,Cupboard,3,20252,420,60336,5889.71,Same Day,Debit Card,No,February,2025
+1145,2025-08-17,Manoj,Kolkata,West Bengal,Electronics,Mouse,8,24538,2977,193327,52470.53,Express,Cash,No,August,2025
+1146,2025-05-21,Anita,Mumbai,Maharashtra,Office Supplies,Printer,7,13145,1535,90480,20762.48,Standard,Credit Card,No,May,2025
+1147,2025-12-14,Pooja,Bengaluru,Karnataka,Electronics,Laptop,4,52520,3136,206944,59782.55,Standard,Cash,No,December,2025
+1148,2025-12-14,Pooja,Pune,Maharashtra,Furniture,Desk,2,10023,751,19295,3233.21,Same Day,Debit Card,No,December,2025
+1149,2025-02-28,Rahul,Hyderabad,Telangana,Furniture,Cupboard,7,8717,533,60486,14207.45,Standard,Cash,No,February,2025
+1150,2025-12-22,Ajay,Chennai,Tamil Nadu,Electronics,Mobile,2,31125,3646,58604,17545.9,Same Day,Debit Card,No,December,2025
+1151,2025-12-30,Kiran,Jaipur,Rajasthan,Office Supplies,Pen,5,11682,1453,56957,16176.44,Same Day,Credit Card,No,December,2025
+1152,2025-09-18,Deepa,Mumbai,Maharashtra,Electronics,Headphones,3,17014,1478,49564,10006.21,Express,Net Banking,No,September,2025
+1153,2025-03-08,Manoj,Mumbai,Maharashtra,Electronics,Tablet,7,48484,3365,336023,83742.38,Same Day,UPI,No,March,2025
+1154,2025-06-12,Kiran,Ahmedabad,Gujarat,Furniture,Bed,9,9410,1129,83561,18446.48,Standard,Credit Card,No,June,2025
+1155,2025-09-15,Anita,Mumbai,Maharashtra,Office Supplies,Notebook,5,5306,726,25804,3344.29,Same Day,Debit Card,No,September,2025
+1156,2025-05-09,Ravi,Jaipur,Rajasthan,Furniture,Table,5,35962,4117,175693,38831.18,Same Day,Cash,No,May,2025
+1157,2025-03-29,Manoj,Kochi,Kerala,Furniture,Cupboard,1,2859,23,2836,818.7,Same Day,Debit Card,No,March,2025
+1158,2025-10-20,Ramesh,Kochi,Kerala,Office Supplies,Notebook,8,4765,657,37463,10881.62,Express,Credit Card,No,October,2025
+1159,2025-06-02,Pooja,Mumbai,Maharashtra,Office Supplies,Notebook,3,7953,951,22908,2860.87,Same Day,Credit Card,No,June,2025
+1160,2025-06-13,Suresh,Kolkata,West Bengal,Electronics,Headphones,6,35249,2614,208880,27819.12,Standard,Debit Card,No,June,2025
+1161,2025-05-07,Arjun,Mumbai,Maharashtra,Electronics,Tablet,7,58133,2616,404315,104703.49,Same Day,Debit Card,No,May,2025
+1162,2025-03-23,Ajay,Jaipur,Rajasthan,Furniture,Desk,5,2518,201,12389,2368.75,Standard,Credit Card,No,March,2025
+1163,2025-06-30,Anita,Bengaluru,Karnataka,Furniture,Desk,10,31840,4396,314004,25685.22,Standard,Net Banking,No,June,2025
+1164,2025-05-16,Suresh,Kolkata,West Bengal,Furniture,Chair,7,38373,1594,267017,42657.36,Express,UPI,No,May,2025
+1165,2025-09-16,Pooja,Jaipur,Rajasthan,Furniture,Cupboard,10,9432,806,93514,15158.96,Express,Cash,No,September,2025
+1166,2025-03-15,Ravi,Kochi,Kerala,Office Supplies,Pen,9,657,17,5896,1397.29,Express,Cash,No,March,2025
+1167,2025-03-18,Manoj,Jaipur,Rajasthan,Electronics,Tablet,10,22375,2525,221225,53680.3,Express,Cash,No,March,2025
+1168,2025-09-17,Divya,Jaipur,Rajasthan,Furniture,Bed,10,32122,136,321084,51706.96,Same Day,UPI,No,September,2025
+1169,2025-10-26,Vinay,Bengaluru,Karnataka,Office Supplies,Pen,5,9483,466,46949,11207.1,Same Day,Net Banking,No,October,2025
+1170,2025-09-26,Manoj,Kolkata,West Bengal,Electronics,Headphones,4,3569,112,14164,1727.62,Express,Debit Card,No,September,2025
+1171,2025-03-19,Ramesh,Chennai,Tamil Nadu,Furniture,Cupboard,10,5081,141,50669,9835.38,Same Day,Debit Card,No,March,2025
+1172,2025-09-27,Kavya,Pune,Maharashtra,Electronics,Monitor,9,23934,2768,212638,53125.0,Same Day,Debit Card,No,September,2025
+1173,2025-09-05,Ravi,Chennai,Tamil Nadu,Furniture,Cupboard,5,20504,1183,101337,23822.12,Same Day,Net Banking,No,September,2025
+1174,2025-09-03,Suresh,Jaipur,Rajasthan,Office Supplies,Pen,5,11105,1112,54413,8898.31,Express,Debit Card,No,September,2025
+1175,2025-05-29,Anita,Delhi,Delhi,Office Supplies,Notebook,6,12264,981,72603,9226.18,Same Day,Debit Card,No,May,2025
+1176,2025-12-23,Asha,Hyderabad,Telangana,Electronics,Keyboard,10,17181,2175,169635,21992.8,Standard,UPI,No,December,2025
+1177,2025-07-31,Meena,Ahmedabad,Gujarat,Electronics,Mouse,3,1839,208,5309,1187.29,Express,Net Banking,No,July,2025
+1178,2025-05-28,Meena,Delhi,Delhi,Office Supplies,Notebook,2,3824,547,7101,1722.07,Standard,Credit Card,No,May,2025
+1179,2025-04-01,Anita,Kolkata,West Bengal,Furniture,Table,5,3455,305,16970,3478.03,Standard,Debit Card,No,April,2025
+1180,2025-08-21,Naveen,Jaipur,Rajasthan,Furniture,Table,9,18880,461,169459,25884.95,Same Day,Net Banking,No,August,2025
+1181,2025-04-06,Rahul,Pune,Maharashtra,Furniture,Cupboard,4,27574,3503,106793,20649.68,Standard,Net Banking,No,April,2025
+1182,2025-04-05,Arjun,Ahmedabad,Gujarat,Furniture,Table,1,26137,1829,24308,5975.55,Express,Debit Card,No,April,2025
+1183,2025-10-21,Rahul,Delhi,Delhi,Office Supplies,Pen,4,7645,628,29952,3448.6,Same Day,Cash,No,October,2025
+1184,2025-12-20,Sneha,Delhi,Delhi,Furniture,Cupboard,4,9753,313,38699,6969.51,Same Day,Debit Card,No,December,2025
+1185,2025-12-26,Naveen,Ahmedabad,Gujarat,Office Supplies,Printer,4,11166,1545,43119,9101.52,Standard,Cash,No,December,2025
+1186,2025-09-28,Suresh,Mumbai,Maharashtra,Office Supplies,Notebook,1,14812,2070,12742,1586.05,Same Day,Credit Card,No,September,2025
+1187,2025-06-17,Divya,Ahmedabad,Gujarat,Electronics,Mouse,4,48483,744,193188,53659.06,Express,UPI,No,June,2025
+1188,2025-03-09,Divya,Kolkata,West Bengal,Furniture,Cupboard,1,31302,2524,28778,6881.44,Express,Debit Card,Yes,March,2025
+1189,2025-04-22,Swathi,Mumbai,Maharashtra,Electronics,Monitor,6,47400,493,283907,81086.17,Standard,Net Banking,Yes,April,2025
+1190,2025-05-27,Ramesh,Hyderabad,Telangana,Electronics,Headphones,7,26040,3561,178719,50356.82,Express,Net Banking,No,May,2025
+1191,2025-12-16,Naveen,Hyderabad,Telangana,Office Supplies,Pen,2,6459,541,12377,1336.92,Standard,UPI,Yes,December,2025
+1192,2025-06-02,Pooja,Jaipur,Rajasthan,Furniture,Cupboard,7,16051,1886,110471,17250.61,Express,Credit Card,No,June,2025
+1193,2025-01-17,Ramesh,Kochi,Kerala,Electronics,Mobile,4,5909,34,23602,4206.28,Same Day,UPI,No,January,2025
+1194,2025-01-23,Kavya,Ahmedabad,Gujarat,Electronics,Keyboard,4,50939,4127,199629,59602.5,Standard,Cash,No,January,2025
+1195,2025-10-23,Manoj,Pune,Maharashtra,Electronics,Tablet,3,44767,3387,130914,19127.87,Standard,Cash,No,October,2025
+1196,2025-03-31,Ramesh,Jaipur,Rajasthan,Furniture,Chair,6,25979,2148,153726,23077.59,Express,Net Banking,No,March,2025
+1197,2025-06-03,Kavya,Hyderabad,Telangana,Office Supplies,Pen,4,4947,724,19064,2130.54,Express,UPI,No,June,2025
+1198,2025-07-31,Ramesh,Jaipur,Rajasthan,Office Supplies,Notebook,7,3351,169,23288,5176.35,Express,Debit Card,No,July,2025
+1199,2025-10-02,Ravi,Bengaluru,Karnataka,Furniture,Desk,10,3591,74,35836,4350.34,Same Day,Cash,No,October,2025
+1200,2025-09-03,Ravi,Pune,Maharashtra,Furniture,Chair,4,8688,980,33772,9495.91,Same Day,Cash,No,September,2025
+1201,2025-07-23,Deepa,Jaipur,Rajasthan,Furniture,Sofa,7,35973,2943,248868,36795.86,Express,Cash,No,July,2025
+1202,2025-08-27,Sneha,Ahmedabad,Gujarat,Furniture,Table,6,28127,1812,166950,40581.46,Standard,Debit Card,No,August,2025
+1203,2025-10-27,Swathi,Kolkata,West Bengal,Furniture,Table,4,16074,2333,61963,16317.32,Express,Cash,No,October,2025
+1204,2025-05-12,Ajay,Ahmedabad,Gujarat,Furniture,Table,6,10172,1119,59913,11229.47,Same Day,UPI,No,May,2025
+1205,2025-01-18,Kiran,Bengaluru,Karnataka,Electronics,Monitor,3,56717,2474,167677,13751.38,Same Day,Net Banking,No,January,2025
+1206,2025-01-31,Manoj,Kochi,Kerala,Furniture,Bed,8,1433,141,11323,1930.51,Standard,Cash,No,January,2025
+1207,2025-10-02,Vinay,Bengaluru,Karnataka,Office Supplies,Printer,7,1773,49,12362,2415.1,Standard,Credit Card,No,October,2025
+1208,2025-09-27,Asha,Pune,Maharashtra,Furniture,Desk,2,27609,1992,53226,15853.43,Standard,Debit Card,No,September,2025
+1209,2025-12-01,Anita,Mumbai,Maharashtra,Furniture,Desk,7,32195,77,225288,52858.41,Standard,Net Banking,No,December,2025
+1210,2025-11-27,Meena,Kochi,Kerala,Electronics,Keyboard,1,16557,2321,14236,2628.11,Standard,UPI,No,November,2025
+1211,2025-10-06,Swathi,Bengaluru,Karnataka,Electronics,Headphones,6,2526,73,15083,3702.82,Same Day,Net Banking,No,October,2025
+1212,2025-06-03,Priya,Kochi,Kerala,Electronics,Keyboard,7,45870,3144,317946,78289.13,Standard,UPI,No,June,2025
+1213,2025-06-27,Anita,Mumbai,Maharashtra,Furniture,Table,2,26998,1336,52660,4556.02,Express,Net Banking,No,June,2025
+1214,2025-04-27,Suresh,Jaipur,Rajasthan,Furniture,Desk,3,39395,3113,115072,11375.18,Same Day,Debit Card,No,April,2025
+1215,2025-02-07,Kiran,Delhi,Delhi,Electronics,Monitor,3,49974,2954,146968,15202.55,Standard,Debit Card,No,February,2025
+1216,2025-07-04,Asha,Mumbai,Maharashtra,Electronics,Laptop,3,29744,4197,85035,14436.37,Standard,UPI,No,July,2025
+1217,2025-10-11,Kiran,Kochi,Kerala,Office Supplies,Pen,7,6799,397,47196,11865.89,Same Day,Cash,No,October,2025
+1218,2025-10-20,Divya,Hyderabad,Telangana,Office Supplies,Pen,3,4953,274,14585,2749.09,Standard,Credit Card,No,October,2025
+1219,2025-05-22,Ramesh,Delhi,Delhi,Furniture,Chair,6,17160,2560,100400,18983.28,Same Day,Credit Card,No,May,2025
+1220,2025-02-24,Arjun,Delhi,Delhi,Electronics,Monitor,6,56655,5399,334531,59161.49,Express,Cash,No,February,2025
+1221,2025-06-03,Meena,Kochi,Kerala,Office Supplies,Notebook,8,6544,326,52026,7497.91,Same Day,Net Banking,No,June,2025
+1222,2025-05-05,Meena,Kolkata,West Bengal,Furniture,Desk,6,37952,4851,222861,66724.2,Standard,Cash,Yes,May,2025
+1223,2025-08-25,Ravi,Ahmedabad,Gujarat,Furniture,Bed,2,27813,4090,51536,5700.88,Express,Credit Card,No,August,2025
+1224,2025-12-04,Arjun,Kolkata,West Bengal,Furniture,Chair,8,32407,3283,255973,50570.24,Same Day,Net Banking,No,December,2025
+1225,2025-01-19,Suresh,Jaipur,Rajasthan,Office Supplies,Printer,2,10794,1361,20227,3197.93,Same Day,Cash,Yes,January,2025
+1226,2025-10-16,Kavya,Pune,Maharashtra,Furniture,Chair,1,17956,2091,15865,3875.94,Same Day,Cash,No,October,2025
+1227,2025-04-24,Pooja,Pune,Maharashtra,Furniture,Desk,10,33798,2825,335155,100377.11,Express,UPI,No,April,2025
+1228,2025-08-01,Kiran,Mumbai,Maharashtra,Office Supplies,Notebook,6,7480,423,44457,8653.34,Express,Net Banking,No,August,2025
+1229,2025-08-13,Pooja,Pune,Maharashtra,Electronics,Tablet,1,54596,6956,47640,7406.93,Standard,Credit Card,No,August,2025
+1230,2025-09-22,Priya,Jaipur,Rajasthan,Electronics,Tablet,9,29442,3318,261660,57185.08,Standard,Net Banking,No,September,2025
+1231,2025-01-15,Manoj,Chennai,Tamil Nadu,Furniture,Cupboard,7,1291,54,8983,1125.32,Same Day,UPI,No,January,2025
+1232,2025-02-22,Naveen,Hyderabad,Telangana,Furniture,Sofa,4,8468,1002,32870,6445.72,Same Day,Debit Card,No,February,2025
+1233,2025-07-18,Manoj,Kolkata,West Bengal,Office Supplies,Notebook,6,10134,353,60451,15658.16,Same Day,Debit Card,No,July,2025
+1234,2025-10-30,Kiran,Hyderabad,Telangana,Furniture,Chair,4,8664,764,33892,7881.79,Same Day,Net Banking,No,October,2025
+1235,2025-11-02,Arjun,Kochi,Kerala,Furniture,Desk,3,36217,5285,103366,29433.77,Standard,Cash,No,November,2025
+1236,2025-09-08,Vinay,Hyderabad,Telangana,Electronics,Tablet,8,42093,2941,333803,96604.33,Express,Credit Card,No,September,2025
+1237,2025-07-16,Naveen,Jaipur,Rajasthan,Office Supplies,Pen,7,6829,909,46894,8793.28,Standard,Cash,Yes,July,2025
+1238,2025-04-23,Vinay,Bengaluru,Karnataka,Furniture,Table,9,12023,936,107271,21930.82,Express,Cash,No,April,2025
+1239,2025-02-27,Swathi,Mumbai,Maharashtra,Furniture,Cupboard,6,3726,451,21905,4385.33,Express,UPI,No,February,2025
+1240,2025-06-02,Anita,Ahmedabad,Gujarat,Furniture,Sofa,2,8693,485,16901,2132.45,Same Day,Cash,No,June,2025
+1241,2025-12-30,Manoj,Kolkata,West Bengal,Electronics,Keyboard,3,52935,1695,157110,40408.21,Same Day,Debit Card,No,December,2025
+1242,2025-05-24,Manoj,Jaipur,Rajasthan,Electronics,Tablet,5,20461,2107,100198,29739.51,Same Day,UPI,No,May,2025
+1243,2025-07-30,Anita,Delhi,Delhi,Office Supplies,Notebook,3,11675,659,34366,9013.03,Same Day,Net Banking,No,July,2025
+1244,2025-03-14,Swathi,Delhi,Delhi,Office Supplies,Pen,7,10401,190,72617,12245.2,Same Day,Debit Card,No,March,2025
+1245,2025-08-21,Ajay,Pune,Maharashtra,Office Supplies,Notebook,2,10421,1360,19482,4547.17,Standard,Cash,No,August,2025
+1246,2025-04-22,Ramesh,Chennai,Tamil Nadu,Furniture,Sofa,6,19585,2241,115269,23877.44,Same Day,Net Banking,No,April,2025
+1247,2025-12-16,Anita,Bengaluru,Karnataka,Electronics,Mouse,8,2567,80,20456,3622.41,Standard,Net Banking,No,December,2025
+1248,2025-12-19,Arjun,Delhi,Delhi,Electronics,Headphones,5,7617,168,37917,6135.18,Same Day,Credit Card,Yes,December,2025
+1249,2025-07-22,Vinay,Chennai,Tamil Nadu,Furniture,Bed,2,7237,437,14037,2595.41,Standard,Cash,No,July,2025
+1250,2025-09-23,Pooja,Bengaluru,Karnataka,Electronics,Mouse,6,55050,6919,323381,75246.5,Express,UPI,No,September,2025
+1251,2025-07-16,Kiran,Mumbai,Maharashtra,Electronics,Tablet,6,59236,6270,349146,87342.82,Standard,Credit Card,No,July,2025
+1252,2025-09-29,Swathi,Bengaluru,Karnataka,Office Supplies,Printer,3,11856,436,35132,7665.02,Standard,Net Banking,No,September,2025
+1253,2025-12-18,Pooja,Chennai,Tamil Nadu,Electronics,Laptop,3,50812,5980,146456,24090.11,Express,Debit Card,No,December,2025
+1254,2025-05-07,Asha,Mumbai,Maharashtra,Electronics,Keyboard,10,40822,5656,402564,34580.8,Same Day,Debit Card,No,May,2025
+1255,2025-09-23,Manoj,Jaipur,Rajasthan,Electronics,Mouse,7,20868,980,145096,27405.05,Standard,Credit Card,No,September,2025
+1256,2025-11-23,Manoj,Mumbai,Maharashtra,Office Supplies,Notebook,6,6357,881,37261,9858.3,Express,Debit Card,No,November,2025
+1257,2025-12-16,Priya,Ahmedabad,Gujarat,Electronics,Laptop,10,5925,220,59030,5239.62,Standard,Net Banking,No,December,2025
+1258,2025-05-27,Divya,Kolkata,West Bengal,Furniture,Bed,7,36164,5046,248102,28181.83,Standard,Debit Card,No,May,2025
+1259,2025-09-19,Ravi,Hyderabad,Telangana,Office Supplies,Pen,7,5101,715,34992,6167.23,Standard,UPI,No,September,2025
+1260,2025-02-14,Ramesh,Mumbai,Maharashtra,Furniture,Cupboard,10,21269,3037,209653,47124.02,Standard,UPI,Yes,February,2025
+1261,2025-12-29,Arjun,Bengaluru,Karnataka,Electronics,Monitor,6,35775,2123,212527,24808.67,Standard,Debit Card,No,December,2025
+1262,2025-01-16,Meena,Kolkata,West Bengal,Furniture,Cupboard,2,38791,631,76951,14555.47,Same Day,Debit Card,Yes,January,2025
+1263,2025-09-13,Swathi,Hyderabad,Telangana,Furniture,Table,5,7743,236,38479,5011.85,Same Day,UPI,Yes,September,2025
+1264,2025-01-07,Deepa,Bengaluru,Karnataka,Furniture,Sofa,7,12728,72,89024,17949.93,Same Day,Net Banking,No,January,2025
+1265,2025-06-14,Deepa,Kolkata,West Bengal,Office Supplies,Pen,5,9384,763,46157,4905.02,Same Day,UPI,No,June,2025
+1266,2025-04-25,Divya,Bengaluru,Karnataka,Furniture,Chair,8,19501,1272,154736,23520.83,Same Day,Net Banking,Yes,April,2025
+1267,2025-07-08,Ravi,Delhi,Delhi,Office Supplies,Pen,10,6053,605,59925,17606.49,Standard,Cash,No,July,2025
+1268,2025-03-19,Rahul,Kolkata,West Bengal,Electronics,Mobile,9,24203,5,217822,53794.28,Express,Debit Card,No,March,2025
+1269,2025-04-16,Divya,Chennai,Tamil Nadu,Furniture,Desk,1,19338,179,19159,5415.87,Same Day,Net Banking,No,April,2025
+1270,2025-08-23,Kiran,Kochi,Kerala,Electronics,Keyboard,3,43260,4848,124932,25601.14,Express,Credit Card,No,August,2025
+1271,2025-05-30,Asha,Pune,Maharashtra,Furniture,Bed,6,30671,1913,182113,17561.38,Standard,Credit Card,No,May,2025
+1272,2025-02-25,Arjun,Mumbai,Maharashtra,Electronics,Monitor,8,22080,2195,174445,27705.92,Standard,Net Banking,No,February,2025
+1273,2025-08-26,Asha,Mumbai,Maharashtra,Electronics,Mobile,5,55658,5370,272920,30739.32,Same Day,Credit Card,No,August,2025
+1274,2025-07-22,Divya,Bengaluru,Karnataka,Office Supplies,Pen,5,529,51,2594,695.22,Same Day,Cash,No,July,2025
+1275,2025-02-18,Pooja,Mumbai,Maharashtra,Electronics,Laptop,1,5541,202,5339,1394.59,Express,UPI,No,February,2025
+1276,2025-10-28,Asha,Mumbai,Maharashtra,Electronics,Laptop,4,43835,1055,174285,17469.51,Express,UPI,Yes,October,2025
+1277,2025-08-25,Anita,Hyderabad,Telangana,Office Supplies,Pen,7,6290,699,43331,7533.79,Express,Credit Card,No,August,2025
+1278,2025-05-21,Asha,Ahmedabad,Gujarat,Electronics,Laptop,10,42078,2417,418363,79386.95,Same Day,Net Banking,Yes,May,2025
+1279,2025-02-14,Asha,Kolkata,West Bengal,Electronics,Monitor,4,43616,5167,169297,50568.88,Same Day,UPI,No,February,2025
+1280,2025-07-03,Ajay,Jaipur,Rajasthan,Furniture,Sofa,10,22076,1107,219653,26261.6,Express,Cash,No,July,2025
+1281,2025-01-16,Asha,Bengaluru,Karnataka,Furniture,Cupboard,6,39272,1307,234325,23908.08,Same Day,Credit Card,No,January,2025
+1282,2025-10-01,Anita,Chennai,Tamil Nadu,Office Supplies,Pen,6,2905,121,17309,3641.02,Same Day,Debit Card,No,October,2025
+1283,2025-01-15,Suresh,Kochi,Kerala,Office Supplies,Notebook,10,8902,632,88388,10484.8,Standard,UPI,Yes,January,2025
+1284,2025-04-30,Manoj,Chennai,Tamil Nadu,Electronics,Keyboard,8,1544,51,12301,3166.5,Express,Credit Card,No,April,2025
+1285,2025-01-31,Rahul,Hyderabad,Telangana,Office Supplies,Printer,3,13888,1494,40170,11702.44,Express,Net Banking,No,January,2025
+1286,2025-02-21,Meena,Delhi,Delhi,Furniture,Table,3,29630,3991,84899,18917.17,Standard,Cash,No,February,2025
+1287,2025-07-02,Deepa,Kochi,Kerala,Electronics,Monitor,5,49603,1455,246560,59258.92,Same Day,Cash,No,July,2025
+1288,2025-10-18,Anita,Hyderabad,Telangana,Office Supplies,Pen,10,1725,254,16996,1885.56,Same Day,UPI,No,October,2025
+1289,2025-06-27,Meena,Hyderabad,Telangana,Office Supplies,Notebook,6,4365,214,25976,3504.14,Standard,Debit Card,No,June,2025
+1290,2025-02-25,Rahul,Bengaluru,Karnataka,Furniture,Desk,7,28133,3102,193829,30483.65,Express,UPI,No,February,2025
+1291,2025-10-23,Deepa,Hyderabad,Telangana,Furniture,Chair,1,2315,133,2182,631.4,Standard,Debit Card,No,October,2025
+1292,2025-07-12,Priya,Mumbai,Maharashtra,Office Supplies,Notebook,6,11562,63,69309,12121.53,Same Day,Credit Card,No,July,2025
+1293,2025-08-11,Priya,Bengaluru,Karnataka,Electronics,Tablet,4,13950,1086,54714,12328.79,Express,Credit Card,No,August,2025
+1294,2025-01-26,Kavya,Kochi,Kerala,Office Supplies,Pen,3,82,6,240,23.83,Same Day,Cash,No,January,2025
+1295,2025-04-13,Sneha,Bengaluru,Karnataka,Electronics,Mobile,5,6869,236,34109,5042.6,Express,Net Banking,No,April,2025
+1296,2025-12-05,Asha,Mumbai,Maharashtra,Office Supplies,Printer,7,14527,1562,100127,16147.32,Express,UPI,No,December,2025
+1297,2025-08-14,Pooja,Delhi,Delhi,Electronics,Headphones,5,38478,5705,186685,42348.2,Standard,Debit Card,No,August,2025
+1298,2025-07-31,Swathi,Chennai,Tamil Nadu,Office Supplies,Notebook,7,6878,972,47174,9717.71,Standard,Net Banking,No,July,2025
+1299,2025-02-10,Kavya,Bengaluru,Karnataka,Office Supplies,Printer,9,11120,1270,98810,11110.05,Express,Credit Card,No,February,2025
+1300,2025-04-19,Ravi,Hyderabad,Telangana,Electronics,Monitor,2,46269,6738,85800,18703.52,Same Day,Debit Card,No,April,2025
+1301,2025-02-04,Kiran,Kolkata,West Bengal,Office Supplies,Pen,9,8534,938,75868,21377.75,Standard,Cash,No,February,2025
+1302,2025-09-25,Ramesh,Mumbai,Maharashtra,Furniture,Table,3,39530,820,117770,33385.93,Same Day,UPI,No,September,2025
+1303,2025-10-02,Suresh,Kolkata,West Bengal,Furniture,Desk,8,32001,1410,254598,35794.22,Standard,Cash,No,October,2025
+1304,2025-12-15,Kavya,Bengaluru,Karnataka,Furniture,Sofa,4,32143,3051,125521,10600.4,Express,Debit Card,No,December,2025
+1305,2025-09-09,Sneha,Chennai,Tamil Nadu,Electronics,Tablet,8,52226,5970,411838,70708.47,Same Day,UPI,No,September,2025
+1306,2025-08-15,Ravi,Kolkata,West Bengal,Office Supplies,Pen,9,13471,115,121124,23420.46,Standard,UPI,No,August,2025
+1307,2025-12-30,Divya,Kolkata,West Bengal,Electronics,Headphones,9,59127,2846,529297,64790.17,Standard,UPI,No,December,2025
+1308,2025-01-17,Pooja,Bengaluru,Karnataka,Furniture,Bed,4,25140,1901,98659,18856.48,Same Day,UPI,Yes,January,2025
+1309,2025-05-04,Suresh,Ahmedabad,Gujarat,Office Supplies,Pen,3,9635,1129,27776,4359.36,Standard,Debit Card,No,May,2025
+1310,2025-05-26,Rahul,Kolkata,West Bengal,Electronics,Mobile,10,52606,1813,524247,116604.89,Same Day,Credit Card,No,May,2025
+1311,2025-11-30,Ramesh,Jaipur,Rajasthan,Electronics,Headphones,1,32570,1418,31152,6612.05,Standard,Credit Card,No,November,2025
+1312,2025-11-08,Vinay,Delhi,Delhi,Furniture,Desk,6,17514,1911,103173,15111.95,Same Day,Cash,No,November,2025
+1313,2025-10-27,Sneha,Bengaluru,Karnataka,Office Supplies,Printer,6,9998,578,59410,8653.94,Standard,Net Banking,No,October,2025
+1314,2025-06-22,Asha,Pune,Maharashtra,Furniture,Sofa,5,10825,1567,52558,6983.2,Standard,Cash,No,June,2025
+1315,2025-12-05,Meena,Hyderabad,Telangana,Office Supplies,Notebook,8,14878,1714,117310,19826.77,Same Day,UPI,No,December,2025
+1316,2025-12-29,Swathi,Chennai,Tamil Nadu,Furniture,Bed,4,36037,3897,140251,39191.15,Same Day,Debit Card,No,December,2025
+1317,2025-06-03,Priya,Jaipur,Rajasthan,Electronics,Tablet,2,32353,2118,62588,14992.4,Same Day,Credit Card,No,June,2025
+1318,2025-12-02,Kiran,Chennai,Tamil Nadu,Furniture,Table,5,22713,1067,112498,23492.46,Express,UPI,No,December,2025
+1319,2025-01-28,Swathi,Kochi,Kerala,Office Supplies,Notebook,8,8219,245,65507,17742.54,Express,Cash,No,January,2025
+1320,2025-07-31,Anita,Hyderabad,Telangana,Electronics,Mobile,6,28316,3748,166148,18527.05,Same Day,Credit Card,No,July,2025
+1321,2025-09-07,Meena,Hyderabad,Telangana,Furniture,Bed,1,30625,1715,28910,7154.14,Standard,Cash,No,September,2025
+1322,2025-09-08,Kiran,Hyderabad,Telangana,Office Supplies,Pen,7,7841,785,54102,4383.73,Same Day,Credit Card,No,September,2025
+1323,2025-01-08,Meena,Jaipur,Rajasthan,Electronics,Laptop,1,42570,5681,36889,10068.36,Express,Credit Card,No,January,2025
+1324,2025-07-16,Divya,Kochi,Kerala,Furniture,Table,2,3996,297,7695,1387.44,Same Day,Cash,No,July,2025
+1325,2025-06-22,Ramesh,Hyderabad,Telangana,Furniture,Desk,6,13348,1941,78147,21843.39,Express,UPI,No,June,2025
+1326,2025-04-25,Arjun,Chennai,Tamil Nadu,Office Supplies,Notebook,10,2037,187,20183,4772.15,Standard,Net Banking,No,April,2025
+1327,2025-10-01,Manoj,Bengaluru,Karnataka,Office Supplies,Notebook,2,810,88,1532,161.59,Express,Net Banking,No,October,2025
+1328,2025-10-08,Asha,Ahmedabad,Gujarat,Office Supplies,Notebook,4,4953,430,19382,4371.92,Same Day,Cash,No,October,2025
+1329,2025-11-15,Manoj,Hyderabad,Telangana,Furniture,Chair,9,8715,233,78202,19757.52,Express,Credit Card,No,November,2025
+1330,2025-04-13,Asha,Jaipur,Rajasthan,Electronics,Tablet,7,20856,2245,143747,27196.65,Standard,Net Banking,No,April,2025
+1331,2025-05-01,Rahul,Bengaluru,Karnataka,Office Supplies,Notebook,2,10981,1011,20951,2363.52,Standard,Cash,No,May,2025
+1332,2025-02-21,Asha,Chennai,Tamil Nadu,Furniture,Sofa,5,4282,178,21232,5781.71,Express,Debit Card,No,February,2025
+1333,2025-08-07,Sneha,Mumbai,Maharashtra,Electronics,Laptop,3,44973,2928,131991,36534.59,Same Day,Debit Card,No,August,2025
+1334,2025-07-10,Meena,Hyderabad,Telangana,Electronics,Monitor,7,31419,3159,216774,50243.56,Express,Net Banking,No,July,2025
+1335,2025-02-27,Arjun,Bengaluru,Karnataka,Electronics,Laptop,7,40215,4660,276845,63465.74,Standard,Cash,No,February,2025
+1336,2025-07-03,Manoj,Bengaluru,Karnataka,Office Supplies,Printer,3,1870,210,5400,955.54,Standard,Debit Card,No,July,2025
+1337,2025-01-07,Divya,Kochi,Kerala,Office Supplies,Printer,4,8524,1071,33025,7642.42,Same Day,UPI,No,January,2025
+1338,2025-12-05,Deepa,Ahmedabad,Gujarat,Furniture,Bed,7,37591,5020,258117,23747.94,Same Day,Credit Card,No,December,2025
+1339,2025-08-29,Ajay,Hyderabad,Telangana,Electronics,Headphones,8,22513,1139,178965,16299.62,Standard,Cash,No,August,2025
+1340,2025-07-26,Deepa,Mumbai,Maharashtra,Furniture,Desk,10,6768,510,67170,11980.1,Standard,Net Banking,Yes,July,2025
+1341,2025-02-22,Kavya,Kolkata,West Bengal,Electronics,Keyboard,9,1511,154,13445,3924.56,Same Day,Debit Card,No,February,2025
+1342,2025-10-15,Ravi,Ahmedabad,Gujarat,Furniture,Sofa,1,15609,1861,13748,2103.91,Same Day,Cash,No,October,2025
+1343,2025-12-03,Suresh,Ahmedabad,Gujarat,Electronics,Laptop,4,1643,212,6360,1395.42,Express,Cash,No,December,2025
+1344,2025-07-11,Sneha,Bengaluru,Karnataka,Electronics,Monitor,3,55360,4166,161914,34712.32,Standard,UPI,No,July,2025
+1345,2025-04-21,Pooja,Chennai,Tamil Nadu,Office Supplies,Pen,2,781,81,1481,391.34,Same Day,UPI,No,April,2025
+1346,2025-08-23,Swathi,Jaipur,Rajasthan,Electronics,Monitor,1,36257,3545,32712,8653.62,Express,Cash,No,August,2025
+1347,2025-12-21,Swathi,Hyderabad,Telangana,Office Supplies,Notebook,2,8279,787,15771,2714.29,Same Day,Credit Card,No,December,2025
+1348,2025-07-23,Meena,Delhi,Delhi,Furniture,Table,3,34573,4487,99232,26728.7,Same Day,Cash,No,July,2025
+1349,2025-04-13,Ravi,Kochi,Kerala,Office Supplies,Pen,6,11659,1331,68623,20212.18,Standard,Cash,No,April,2025
+1350,2025-12-22,Meena,Mumbai,Maharashtra,Furniture,Cupboard,8,38397,3419,303757,69357.92,Same Day,Debit Card,No,December,2025
+1351,2025-01-07,Divya,Mumbai,Maharashtra,Electronics,Monitor,3,4977,273,14658,3591.81,Standard,Debit Card,No,January,2025
+1352,2025-03-16,Anita,Delhi,Delhi,Electronics,Headphones,9,3617,463,32090,3290.69,Same Day,Cash,No,March,2025
+1353,2025-11-28,Naveen,Kolkata,West Bengal,Electronics,Keyboard,5,46912,3174,231386,39716.15,Same Day,Debit Card,No,November,2025
+1354,2025-01-28,Rahul,Delhi,Delhi,Electronics,Keyboard,8,55893,6025,441119,108569.84,Same Day,Cash,No,January,2025
+1355,2025-04-10,Vinay,Ahmedabad,Gujarat,Electronics,Mouse,2,13753,488,27018,4403.49,Express,Debit Card,No,April,2025
+1356,2025-05-16,Arjun,Hyderabad,Telangana,Office Supplies,Pen,1,11647,317,11330,1005.96,Express,Cash,Yes,May,2025
+1357,2025-11-17,Manoj,Delhi,Delhi,Furniture,Cupboard,9,5776,724,51260,7685.36,Standard,Credit Card,No,November,2025
+1358,2025-02-04,Divya,Hyderabad,Telangana,Furniture,Cupboard,9,7025,453,62772,17221.33,Same Day,Debit Card,No,February,2025
+1359,2025-07-04,Vinay,Chennai,Tamil Nadu,Office Supplies,Printer,8,1899,177,15015,2673.37,Same Day,Cash,No,July,2025
+1360,2025-05-05,Anita,Pune,Maharashtra,Furniture,Chair,7,36404,2316,252512,21573.43,Same Day,Debit Card,No,May,2025
+1361,2025-09-18,Pooja,Ahmedabad,Gujarat,Electronics,Tablet,4,22492,393,89575,10464.77,Same Day,Cash,Yes,September,2025
+1362,2025-11-17,Kiran,Chennai,Tamil Nadu,Office Supplies,Printer,4,13711,425,54419,6814.76,Same Day,Net Banking,No,November,2025
+1363,2025-12-18,Arjun,Bengaluru,Karnataka,Furniture,Bed,6,6735,55,40355,4808.63,Express,Cash,No,December,2025
+1364,2025-10-22,Deepa,Delhi,Delhi,Furniture,Desk,8,27505,2591,217449,18203.96,Same Day,UPI,No,October,2025
+1365,2025-01-04,Manoj,Mumbai,Maharashtra,Office Supplies,Printer,1,5880,514,5366,554.58,Same Day,Debit Card,No,January,2025
+1366,2025-02-14,Vinay,Ahmedabad,Gujarat,Furniture,Desk,1,11244,450,10794,1187.38,Express,Cash,No,February,2025
+1367,2025-11-21,Arjun,Delhi,Delhi,Office Supplies,Printer,6,14352,579,85533,9161.59,Standard,Cash,No,November,2025
+1368,2025-07-21,Naveen,Jaipur,Rajasthan,Electronics,Tablet,4,50540,3380,198780,55506.96,Same Day,Credit Card,No,July,2025
+1369,2025-04-05,Deepa,Kochi,Kerala,Furniture,Table,2,38178,445,75911,20291.41,Same Day,Net Banking,No,April,2025
+1370,2025-02-07,Vinay,Mumbai,Maharashtra,Furniture,Chair,4,39049,2710,153486,24338.34,Same Day,Credit Card,No,February,2025
+1371,2025-05-26,Manoj,Mumbai,Maharashtra,Electronics,Tablet,8,31033,2504,245760,57154.14,Standard,Cash,No,May,2025
+1372,2025-07-06,Meena,Kolkata,West Bengal,Electronics,Laptop,6,17633,2624,103174,18153.19,Express,Credit Card,No,July,2025
+1373,2025-09-03,Pooja,Ahmedabad,Gujarat,Furniture,Sofa,8,8132,167,64889,17208.2,Standard,Cash,No,September,2025
+1374,2025-05-15,Kiran,Mumbai,Maharashtra,Electronics,Headphones,9,42894,4766,381280,79061.52,Same Day,Credit Card,Yes,May,2025
+1375,2025-10-10,Asha,Jaipur,Rajasthan,Office Supplies,Pen,3,3678,297,10737,1175.21,Same Day,Cash,No,October,2025
+1376,2025-07-23,Suresh,Jaipur,Rajasthan,Electronics,Mouse,4,57073,8423,219869,24379.42,Standard,Credit Card,No,July,2025
+1377,2025-10-17,Arjun,Ahmedabad,Gujarat,Furniture,Chair,4,32958,514,131318,18142.71,Standard,UPI,No,October,2025
+1378,2025-09-23,Suresh,Kolkata,West Bengal,Furniture,Desk,1,22238,2882,19356,5672.41,Same Day,Debit Card,No,September,2025
+1379,2025-10-24,Naveen,Kochi,Kerala,Electronics,Monitor,7,25440,3679,174401,46007.54,Same Day,Debit Card,No,October,2025
+1380,2025-04-25,Divya,Kolkata,West Bengal,Furniture,Sofa,8,32595,54,260706,49639.5,Standard,Net Banking,No,April,2025
+1381,2025-04-28,Kiran,Jaipur,Rajasthan,Office Supplies,Pen,4,2598,185,10207,2168.42,Standard,Credit Card,No,April,2025
+1382,2025-06-19,Sneha,Ahmedabad,Gujarat,Office Supplies,Pen,8,2661,331,20957,5518.82,Standard,Credit Card,Yes,June,2025
+1383,2025-03-07,Swathi,Kochi,Kerala,Electronics,Mobile,9,4068,57,36555,4262.13,Standard,Cash,No,March,2025
+1384,2025-11-03,Swathi,Bengaluru,Karnataka,Office Supplies,Printer,5,7379,965,35930,9730.08,Standard,Credit Card,No,November,2025
+1385,2025-11-04,Arjun,Kochi,Kerala,Electronics,Keyboard,9,18835,2808,166707,25904.21,Express,Cash,No,November,2025
+1386,2025-02-05,Deepa,Kolkata,West Bengal,Furniture,Table,2,14261,2065,26457,6099.95,Standard,Cash,No,February,2025
+1387,2025-04-01,Ajay,Kochi,Kerala,Office Supplies,Notebook,9,1546,123,13791,3103.89,Same Day,Cash,Yes,April,2025
+1388,2025-12-14,Ramesh,Jaipur,Rajasthan,Furniture,Sofa,1,35722,1879,33843,9694.42,Express,Net Banking,No,December,2025
+1389,2025-10-29,Swathi,Mumbai,Maharashtra,Furniture,Table,5,16237,343,80842,11505.33,Same Day,Net Banking,No,October,2025
+1390,2025-04-07,Rahul,Bengaluru,Karnataka,Office Supplies,Printer,2,6164,670,11658,1459.49,Express,Net Banking,No,April,2025
+1391,2025-02-24,Arjun,Kolkata,West Bengal,Office Supplies,Printer,5,6959,748,34047,7306.95,Same Day,Net Banking,No,February,2025
+1392,2025-07-31,Naveen,Jaipur,Rajasthan,Furniture,Table,6,37366,2078,222118,66073.85,Same Day,Debit Card,No,July,2025
+1393,2025-03-12,Sneha,Chennai,Tamil Nadu,Furniture,Bed,3,15054,1640,43522,11008.36,Same Day,Cash,Yes,March,2025
+1394,2025-03-24,Kavya,Bengaluru,Karnataka,Electronics,Headphones,3,32411,524,96709,13334.26,Express,UPI,No,March,2025
+1395,2025-01-20,Kavya,Kolkata,West Bengal,Office Supplies,Printer,9,12694,1679,112567,13345.9,Express,Net Banking,Yes,January,2025
+1396,2025-04-14,Divya,Delhi,Delhi,Electronics,Laptop,10,34959,1897,347693,74872.84,Same Day,UPI,No,April,2025
+1397,2025-05-03,Rahul,Hyderabad,Telangana,Electronics,Tablet,7,24642,2400,170094,21103.27,Standard,UPI,No,May,2025
+1398,2025-10-09,Vinay,Jaipur,Rajasthan,Office Supplies,Pen,6,3727,199,22163,3990.38,Express,Cash,Yes,October,2025
+1399,2025-05-14,Priya,Kolkata,West Bengal,Office Supplies,Notebook,9,4841,348,43221,12462.49,Same Day,Debit Card,No,May,2025
+1400,2025-10-22,Asha,Ahmedabad,Gujarat,Furniture,Cupboard,8,16943,1391,134153,39101.91,Express,Net Banking,No,October,2025
+1401,2025-01-15,Ajay,Mumbai,Maharashtra,Furniture,Chair,7,15442,941,107153,27434.97,Express,Debit Card,No,January,2025
+1402,2025-10-02,Rahul,Delhi,Delhi,Electronics,Tablet,2,27644,1462,53826,9949.32,Express,Credit Card,No,October,2025
+1403,2025-05-18,Priya,Chennai,Tamil Nadu,Furniture,Bed,4,16863,1087,66365,8328.23,Standard,Credit Card,No,May,2025
+1404,2025-07-02,Arjun,Mumbai,Maharashtra,Electronics,Laptop,8,41727,4435,329381,95770.32,Express,Debit Card,No,July,2025
+1405,2025-06-11,Ajay,Kochi,Kerala,Furniture,Desk,3,34497,3259,100232,12915.94,Same Day,Credit Card,Yes,June,2025
+1406,2025-09-27,Ramesh,Ahmedabad,Gujarat,Office Supplies,Notebook,9,14116,715,126329,22812.89,Standard,Cash,No,September,2025
+1407,2025-06-11,Rahul,Bengaluru,Karnataka,Office Supplies,Notebook,7,5351,370,37087,7966.7,Express,Credit Card,No,June,2025
+1408,2025-05-15,Deepa,Delhi,Delhi,Furniture,Cupboard,6,13052,868,77444,9782.51,Same Day,Debit Card,No,May,2025
+1409,2025-07-25,Asha,Ahmedabad,Gujarat,Electronics,Keyboard,3,39241,818,116905,27891.12,Standard,Cash,No,July,2025
+1410,2025-07-15,Ravi,Hyderabad,Telangana,Office Supplies,Notebook,8,2913,215,23089,4384.87,Same Day,Cash,No,July,2025
+1411,2025-06-11,Ajay,Delhi,Delhi,Furniture,Cupboard,10,27109,2828,268262,31101.01,Standard,Debit Card,No,June,2025
+1412,2025-11-19,Sneha,Ahmedabad,Gujarat,Office Supplies,Pen,5,9200,1141,44859,12785.08,Express,Debit Card,Yes,November,2025
+1413,2025-07-30,Sneha,Pune,Maharashtra,Office Supplies,Printer,4,10667,1329,41339,8203.99,Express,Debit Card,No,July,2025
+1414,2025-12-11,Divya,Ahmedabad,Gujarat,Office Supplies,Pen,2,7618,296,14940,4048.99,Same Day,Debit Card,No,December,2025
+1415,2025-11-20,Manoj,Kochi,Kerala,Furniture,Chair,2,23519,1284,45754,6849.98,Express,Debit Card,No,November,2025
+1416,2025-11-27,Kavya,Delhi,Delhi,Furniture,Sofa,10,30510,1370,303730,36585.79,Standard,Credit Card,No,November,2025
+1417,2025-12-05,Asha,Mumbai,Maharashtra,Electronics,Mobile,7,8250,969,56781,11393.42,Standard,Net Banking,No,December,2025
+1418,2025-02-12,Sneha,Delhi,Delhi,Office Supplies,Notebook,2,5088,234,9942,1336.48,Express,Net Banking,No,February,2025
+1419,2025-03-09,Divya,Hyderabad,Telangana,Electronics,Laptop,6,57885,7801,339509,62056.33,Same Day,Debit Card,No,March,2025
+1420,2025-08-16,Arjun,Jaipur,Rajasthan,Electronics,Keyboard,10,31420,4288,309912,68414.01,Same Day,Debit Card,No,August,2025
+1421,2025-09-04,Naveen,Chennai,Tamil Nadu,Electronics,Monitor,5,25471,637,126718,18600.43,Standard,Cash,No,September,2025
+1422,2025-06-26,Vinay,Ahmedabad,Gujarat,Office Supplies,Notebook,8,4928,9,39415,9794.28,Express,Cash,No,June,2025
+1423,2025-01-04,Naveen,Pune,Maharashtra,Electronics,Monitor,9,30146,1337,269977,64061.86,Same Day,Net Banking,No,January,2025
+1424,2025-04-23,Asha,Mumbai,Maharashtra,Furniture,Bed,4,18816,2656,72608,17675.98,Express,Net Banking,No,April,2025
+1425,2025-02-05,Priya,Hyderabad,Telangana,Furniture,Chair,8,30672,4030,241346,29278.57,Standard,Credit Card,Yes,February,2025
+1426,2025-10-01,Rahul,Hyderabad,Telangana,Electronics,Tablet,5,9694,16,48454,6358.05,Standard,UPI,No,October,2025
+1427,2025-04-22,Meena,Kolkata,West Bengal,Furniture,Desk,6,3079,41,18433,4895.44,Standard,UPI,No,April,2025
+1428,2025-07-20,Kiran,Jaipur,Rajasthan,Furniture,Table,4,17389,1562,67994,17829.08,Standard,Credit Card,No,July,2025
+1429,2025-08-15,Deepa,Bengaluru,Karnataka,Electronics,Monitor,2,35653,3187,68119,15661.74,Express,Debit Card,No,August,2025
+1430,2025-11-19,Anita,Jaipur,Rajasthan,Office Supplies,Notebook,5,3275,184,16191,4456.64,Same Day,Credit Card,No,November,2025
+1431,2025-05-01,Ramesh,Pune,Maharashtra,Electronics,Mobile,5,39818,1991,197099,16155.13,Standard,Cash,No,May,2025
+1432,2025-12-19,Manoj,Hyderabad,Telangana,Furniture,Chair,4,33762,2772,132276,37670.45,Same Day,UPI,Yes,December,2025
+1433,2025-07-02,Arjun,Jaipur,Rajasthan,Electronics,Mobile,8,16748,1422,132562,34097.01,Express,Credit Card,Yes,July,2025
+1434,2025-12-19,Kavya,Pune,Maharashtra,Office Supplies,Notebook,5,11597,896,57089,11588.24,Same Day,Net Banking,No,December,2025
+1435,2025-10-18,Priya,Jaipur,Rajasthan,Furniture,Sofa,8,37341,564,298164,58693.65,Express,Debit Card,No,October,2025
+1436,2025-10-05,Suresh,Ahmedabad,Gujarat,Electronics,Headphones,9,26340,76,236984,51269.5,Express,Cash,No,October,2025
+1437,2025-06-14,Kiran,Jaipur,Rajasthan,Furniture,Table,9,33607,4517,297946,33938.71,Express,Debit Card,No,June,2025
+1438,2025-11-25,Meena,Mumbai,Maharashtra,Electronics,Keyboard,2,4368,32,8704,1083.28,Express,Credit Card,No,November,2025
+1439,2025-01-17,Swathi,Kolkata,West Bengal,Office Supplies,Pen,9,4213,50,37867,6081.36,Same Day,UPI,Yes,January,2025
+1440,2025-04-17,Ajay,Mumbai,Maharashtra,Furniture,Bed,1,37570,3407,34163,8911.28,Same Day,UPI,No,April,2025
+1441,2025-05-17,Divya,Bengaluru,Karnataka,Office Supplies,Notebook,5,8531,198,42457,4342.06,Standard,Cash,No,May,2025
+1442,2025-04-08,Ravi,Jaipur,Rajasthan,Office Supplies,Notebook,10,9169,1143,90547,15514.38,Standard,Cash,No,April,2025
+1443,2025-12-12,Pooja,Kolkata,West Bengal,Electronics,Mobile,3,37542,2764,109862,24681.27,Same Day,Cash,No,December,2025
+1444,2025-06-30,Meena,Jaipur,Rajasthan,Furniture,Sofa,7,29219,2649,201884,43173.08,Same Day,Cash,No,June,2025
+1445,2025-07-12,Naveen,Delhi,Delhi,Furniture,Desk,8,1012,8,8088,2396.07,Same Day,UPI,No,July,2025
+1446,2025-03-11,Vinay,Bengaluru,Karnataka,Furniture,Table,4,21637,3160,83388,21749.82,Same Day,Debit Card,No,March,2025
+1447,2025-09-19,Naveen,Kochi,Kerala,Office Supplies,Notebook,2,5847,159,11535,1274.04,Express,Cash,No,September,2025
+1448,2025-04-30,Asha,Delhi,Delhi,Electronics,Keyboard,7,38794,632,270926,64802.17,Express,Credit Card,No,April,2025
+1449,2025-12-20,Swathi,Mumbai,Maharashtra,Office Supplies,Printer,5,6271,80,31275,7869.63,Express,Debit Card,No,December,2025
+1450,2025-08-02,Sneha,Chennai,Tamil Nadu,Office Supplies,Printer,10,906,78,8982,1754.76,Express,Cash,No,August,2025
+1451,2025-03-18,Meena,Jaipur,Rajasthan,Office Supplies,Notebook,3,7320,1033,20927,2088.9,Express,Debit Card,No,March,2025
+1452,2025-03-17,Arjun,Pune,Maharashtra,Electronics,Monitor,10,50344,3270,500170,68904.8,Express,Cash,No,March,2025
+1453,2025-12-24,Arjun,Hyderabad,Telangana,Furniture,Cupboard,4,26907,2340,105288,12965.36,Same Day,Cash,No,December,2025
+1454,2025-05-05,Kiran,Delhi,Delhi,Furniture,Sofa,10,8374,847,82893,14355.32,Express,Credit Card,No,May,2025
+1455,2025-06-26,Manoj,Bengaluru,Karnataka,Furniture,Table,6,29980,1194,178686,31609.9,Standard,Credit Card,No,June,2025
+1456,2025-03-21,Kiran,Mumbai,Maharashtra,Office Supplies,Notebook,4,14253,1178,55834,4635.41,Same Day,UPI,No,March,2025
+1457,2025-08-19,Ajay,Bengaluru,Karnataka,Furniture,Table,9,14356,2143,127061,31139.87,Same Day,Net Banking,No,August,2025
+1458,2025-03-14,Rahul,Kolkata,West Bengal,Office Supplies,Printer,9,2810,30,25260,3599.12,Same Day,Cash,No,March,2025
+1459,2025-01-28,Pooja,Bengaluru,Karnataka,Electronics,Monitor,5,44949,883,223862,18848.56,Same Day,Net Banking,No,January,2025
+1460,2025-07-14,Divya,Mumbai,Maharashtra,Furniture,Desk,10,6768,203,67477,12830.29,Express,Cash,Yes,July,2025
+1461,2025-01-21,Deepa,Jaipur,Rajasthan,Furniture,Sofa,8,11289,710,89602,20657.61,Express,Debit Card,No,January,2025
+1462,2025-09-14,Asha,Bengaluru,Karnataka,Office Supplies,Pen,7,9112,573,63211,8193.93,Express,Net Banking,No,September,2025
+1463,2025-02-14,Kavya,Jaipur,Rajasthan,Office Supplies,Printer,4,9406,312,37312,6485.66,Express,Cash,No,February,2025
+1464,2025-08-18,Naveen,Hyderabad,Telangana,Electronics,Mouse,3,39578,1657,117077,31583.78,Express,Cash,No,August,2025
+1465,2025-08-09,Arjun,Kochi,Kerala,Electronics,Tablet,2,38025,969,75081,9047.99,Standard,UPI,No,August,2025
+1466,2025-07-31,Ramesh,Delhi,Delhi,Furniture,Bed,5,13316,269,66311,8000.04,Same Day,Cash,No,July,2025
+1467,2025-11-07,Swathi,Kochi,Kerala,Electronics,Keyboard,4,16633,325,66207,15319.71,Express,Credit Card,No,November,2025
+1468,2025-11-06,Ajay,Pune,Maharashtra,Electronics,Headphones,7,33707,1341,234608,28743.51,Standard,Net Banking,Yes,November,2025
+1469,2025-05-19,Ramesh,Chennai,Tamil Nadu,Office Supplies,Printer,4,1103,45,4367,1240.07,Express,Cash,No,May,2025
+1470,2025-12-19,Meena,Ahmedabad,Gujarat,Electronics,Monitor,7,52370,6023,360567,94235.01,Same Day,Debit Card,No,December,2025
+1471,2025-11-10,Swathi,Kochi,Kerala,Office Supplies,Printer,1,7419,935,6484,1698.43,Standard,Credit Card,No,November,2025
+1472,2025-10-03,Kavya,Bengaluru,Karnataka,Office Supplies,Pen,9,3130,149,28021,4951.36,Express,Debit Card,No,October,2025
+1473,2025-03-27,Ramesh,Delhi,Delhi,Office Supplies,Notebook,9,13616,1323,121221,21743.84,Same Day,Cash,No,March,2025
+1474,2025-04-03,Swathi,Jaipur,Rajasthan,Electronics,Monitor,7,22698,732,158154,28437.63,Same Day,Credit Card,No,April,2025
+1475,2025-02-16,Asha,Pune,Maharashtra,Office Supplies,Printer,3,1514,29,4513,1062.22,Same Day,Debit Card,No,February,2025
+1476,2025-09-26,Kavya,Jaipur,Rajasthan,Office Supplies,Notebook,7,739,98,5075,596.79,Express,Cash,No,September,2025
+1477,2025-03-25,Arjun,Hyderabad,Telangana,Office Supplies,Notebook,7,11982,1574,82300,23983.25,Express,Credit Card,No,March,2025
+1478,2025-03-09,Ravi,Bengaluru,Karnataka,Office Supplies,Pen,1,14035,2042,11993,2393.45,Standard,Cash,No,March,2025
+1479,2025-05-02,Ravi,Kochi,Kerala,Office Supplies,Pen,8,1320,153,10407,2206.52,Standard,Cash,No,May,2025
+1480,2025-11-14,Naveen,Chennai,Tamil Nadu,Electronics,Mobile,3,5108,148,15176,4064.78,Same Day,Cash,No,November,2025
+1481,2025-06-02,Meena,Mumbai,Maharashtra,Electronics,Laptop,7,13181,582,91685,19660.91,Same Day,Cash,No,June,2025
+1482,2025-10-15,Priya,Ahmedabad,Gujarat,Office Supplies,Printer,6,12611,612,75054,11334.72,Express,UPI,No,October,2025
+1483,2025-10-09,Kiran,Delhi,Delhi,Furniture,Table,2,18984,2158,35810,6124.47,Standard,Credit Card,No,October,2025
+1484,2025-01-30,Sneha,Kochi,Kerala,Office Supplies,Printer,9,11883,1410,105537,22484.78,Same Day,Debit Card,No,January,2025
+1485,2025-11-08,Meena,Delhi,Delhi,Office Supplies,Printer,10,10084,1152,99688,18861.7,Same Day,Net Banking,No,November,2025
+1486,2025-04-03,Manoj,Chennai,Tamil Nadu,Office Supplies,Pen,4,412,29,1619,352.3,Standard,Credit Card,No,April,2025
+1487,2025-08-01,Ramesh,Bengaluru,Karnataka,Furniture,Sofa,9,14915,824,133411,30925.17,Express,UPI,No,August,2025
+1488,2025-06-03,Divya,Jaipur,Rajasthan,Furniture,Chair,2,22842,1622,44062,10547.0,Same Day,UPI,No,June,2025
+1489,2025-04-10,Meena,Pune,Maharashtra,Office Supplies,Pen,8,10598,278,84506,15712.12,Same Day,Net Banking,No,April,2025
+1490,2025-06-21,Pooja,Kolkata,West Bengal,Office Supplies,Notebook,9,11897,1388,105685,15790.46,Same Day,UPI,No,June,2025
+1491,2025-10-23,Meena,Pune,Maharashtra,Electronics,Mobile,5,56598,6147,276843,60305.37,Standard,Cash,No,October,2025
+1492,2025-07-19,Priya,Kochi,Kerala,Electronics,Headphones,5,47720,259,238341,33303.25,Standard,Net Banking,No,July,2025
+1493,2025-07-10,Pooja,Delhi,Delhi,Electronics,Keyboard,5,12969,1607,63238,5579.29,Standard,UPI,No,July,2025
+1494,2025-09-17,Rahul,Ahmedabad,Gujarat,Office Supplies,Notebook,4,12020,1789,46291,9035.92,Express,Credit Card,No,September,2025
+1495,2025-09-22,Arjun,Chennai,Tamil Nadu,Office Supplies,Notebook,8,1917,2,15334,2275.81,Standard,Cash,No,September,2025
+1496,2025-06-20,Pooja,Bengaluru,Karnataka,Electronics,Keyboard,5,2973,159,14706,3243.37,Standard,Debit Card,No,June,2025
+1497,2025-04-09,Vinay,Delhi,Delhi,Office Supplies,Pen,8,4487,152,35744,4098.02,Standard,UPI,No,April,2025
+1498,2025-10-14,Divya,Mumbai,Maharashtra,Electronics,Keyboard,6,37503,1159,223859,64364.19,Express,Cash,No,October,2025
+1499,2025-03-29,Kiran,Delhi,Delhi,Office Supplies,Pen,9,2151,14,19345,3551.0,Same Day,UPI,No,March,2025
+1500,2025-07-16,Anita,Mumbai,Maharashtra,Furniture,Desk,3,39846,5653,113885,26633.19,Same Day,Debit Card,No,July,2025
+1501,2025-06-20,Ravi,Jaipur,Rajasthan,Electronics,Headphones,8,38710,5722,303958,55630.61,Express,Debit Card,No,June,2025
+1502,2025-08-29,Deepa,Chennai,Tamil Nadu,Electronics,Headphones,10,18411,751,183359,42890.46,Same Day,Debit Card,No,August,2025
+1503,2025-08-21,Ajay,Bengaluru,Karnataka,Electronics,Monitor,2,24532,3464,45600,5361.48,Express,Cash,No,August,2025
+1504,2025-03-07,Divya,Mumbai,Maharashtra,Furniture,Bed,2,37447,581,74313,18900.38,Same Day,Net Banking,No,March,2025
+1505,2025-10-30,Ramesh,Chennai,Tamil Nadu,Office Supplies,Notebook,9,6308,67,56705,8786.84,Same Day,Cash,No,October,2025
+1506,2025-08-11,Swathi,Pune,Maharashtra,Office Supplies,Printer,4,12133,1457,47075,9712.58,Express,UPI,No,August,2025
+1507,2025-11-02,Pooja,Pune,Maharashtra,Office Supplies,Notebook,8,6668,71,53273,11273.47,Same Day,Cash,No,November,2025
+1508,2025-06-17,Ajay,Bengaluru,Karnataka,Electronics,Mobile,3,59647,3,178938,44118.43,Same Day,Credit Card,No,June,2025
+1509,2025-09-30,Vinay,Kolkata,West Bengal,Office Supplies,Printer,8,11185,648,88832,12964.3,Same Day,Debit Card,No,September,2025
+1510,2025-06-26,Kiran,Kochi,Kerala,Electronics,Keyboard,9,27989,2409,249492,23384.97,Same Day,UPI,Yes,June,2025
+1511,2025-12-27,Naveen,Pune,Maharashtra,Electronics,Headphones,5,58233,7073,284092,66616.4,Express,Debit Card,No,December,2025
+1512,2025-07-27,Kavya,Kolkata,West Bengal,Office Supplies,Notebook,3,3103,284,9025,1485.61,Express,Net Banking,No,July,2025
+1513,2025-05-28,Arjun,Hyderabad,Telangana,Electronics,Laptop,1,10936,894,10042,2957.31,Standard,UPI,No,May,2025
+1514,2025-11-25,Ramesh,Ahmedabad,Gujarat,Office Supplies,Printer,7,7464,1043,51205,8874.21,Express,Net Banking,No,November,2025
+1515,2025-04-26,Priya,Kolkata,West Bengal,Office Supplies,Notebook,10,11687,1027,115843,16129.41,Same Day,Cash,No,April,2025
+1516,2025-01-18,Anita,Kochi,Kerala,Furniture,Bed,6,39028,5656,228512,22305.94,Same Day,Cash,No,January,2025
+1517,2025-08-27,Divya,Mumbai,Maharashtra,Office Supplies,Printer,2,10352,1518,19186,4336.46,Same Day,UPI,No,August,2025
+1518,2025-10-24,Vinay,Kochi,Kerala,Electronics,Tablet,9,52521,3719,468970,90410.8,Express,Cash,No,October,2025
+1519,2025-08-04,Suresh,Delhi,Delhi,Furniture,Table,1,20927,2308,18619,2556.34,Same Day,Net Banking,No,August,2025
+1520,2025-03-28,Swathi,Bengaluru,Karnataka,Office Supplies,Pen,10,7962,168,79452,8572.93,Standard,Debit Card,No,March,2025
+1521,2025-03-09,Manoj,Delhi,Delhi,Furniture,Sofa,1,8310,357,7953,2228.66,Same Day,Credit Card,No,March,2025
+1522,2025-07-09,Priya,Delhi,Delhi,Office Supplies,Notebook,8,14143,135,113009,17564.6,Standard,Credit Card,No,July,2025
+1523,2025-03-20,Ajay,Kolkata,West Bengal,Furniture,Table,8,11963,1183,94521,22832.44,Express,UPI,No,March,2025
+1524,2025-03-01,Anita,Hyderabad,Telangana,Furniture,Desk,8,32212,4362,253334,33289.48,Same Day,Net Banking,No,March,2025
+1525,2025-05-15,Arjun,Jaipur,Rajasthan,Furniture,Chair,5,30413,2586,149479,43586.25,Same Day,UPI,No,May,2025
+1526,2025-09-30,Suresh,Kolkata,West Bengal,Office Supplies,Printer,5,4395,100,21875,2978.84,Same Day,Net Banking,No,September,2025
+1527,2025-12-12,Deepa,Kochi,Kerala,Electronics,Keyboard,6,45914,4486,270998,22310.5,Standard,UPI,Yes,December,2025
+1528,2025-07-30,Sneha,Jaipur,Rajasthan,Electronics,Mouse,8,24536,1160,195128,26423.68,Standard,UPI,No,July,2025
+1529,2025-02-17,Anita,Kochi,Kerala,Office Supplies,Notebook,10,11621,245,115965,11481.12,Same Day,Credit Card,No,February,2025
+1530,2025-12-03,Swathi,Hyderabad,Telangana,Electronics,Mouse,3,18102,2705,51601,14755.82,Same Day,Net Banking,No,December,2025
+1531,2025-08-07,Meena,Delhi,Delhi,Electronics,Headphones,2,19672,1591,37753,5783.16,Standard,Debit Card,No,August,2025
+1532,2025-04-02,Pooja,Mumbai,Maharashtra,Furniture,Table,10,12694,1007,125933,13078.73,Same Day,Net Banking,No,April,2025
+1533,2025-11-11,Sneha,Ahmedabad,Gujarat,Office Supplies,Pen,2,1173,146,2200,528.13,Express,UPI,No,November,2025
+1534,2025-03-18,Rahul,Bengaluru,Karnataka,Office Supplies,Pen,5,14841,1602,72603,14986.77,Same Day,Net Banking,No,March,2025
+1535,2025-08-12,Kavya,Mumbai,Maharashtra,Office Supplies,Notebook,1,2005,290,1715,339.17,Express,Debit Card,No,August,2025
+1536,2025-07-25,Anita,Mumbai,Maharashtra,Furniture,Cupboard,6,31122,2375,184357,41022.08,Standard,Cash,Yes,July,2025
+1537,2025-07-16,Ravi,Delhi,Delhi,Office Supplies,Pen,2,7990,173,15807,4342.93,Express,Credit Card,No,July,2025
+1538,2025-01-19,Ravi,Bengaluru,Karnataka,Office Supplies,Printer,4,1052,138,4070,901.71,Express,Cash,No,January,2025
+1539,2025-01-09,Anita,Pune,Maharashtra,Electronics,Tablet,1,28075,3754,24321,6975.74,Same Day,Credit Card,No,January,2025
+1540,2025-04-30,Kiran,Bengaluru,Karnataka,Office Supplies,Notebook,8,7740,93,61827,8247.11,Same Day,Credit Card,Yes,April,2025
+1541,2025-03-30,Anita,Delhi,Delhi,Electronics,Monitor,10,12686,1674,125186,32528.77,Standard,Net Banking,No,March,2025
+1542,2025-11-12,Deepa,Mumbai,Maharashtra,Electronics,Monitor,6,54683,1979,326119,96103.26,Same Day,Cash,No,November,2025
+1543,2025-06-14,Ravi,Bengaluru,Karnataka,Office Supplies,Notebook,6,4507,144,26898,6634.69,Standard,Debit Card,No,June,2025
+1544,2025-03-26,Pooja,Chennai,Tamil Nadu,Office Supplies,Notebook,3,12761,323,37960,3167.33,Express,UPI,Yes,March,2025
+1545,2025-01-04,Priya,Mumbai,Maharashtra,Office Supplies,Printer,10,6839,974,67416,15662.01,Standard,Credit Card,No,January,2025
+1546,2025-09-25,Pooja,Kolkata,West Bengal,Electronics,Mobile,10,46829,1474,466816,111001.25,Same Day,UPI,No,September,2025
+1547,2025-06-28,Ramesh,Bengaluru,Karnataka,Office Supplies,Notebook,4,1587,158,6190,988.04,Same Day,Cash,No,June,2025
+1548,2025-08-26,Ravi,Delhi,Delhi,Electronics,Mobile,2,53706,6912,100500,29455.17,Express,Net Banking,No,August,2025
+1549,2025-03-23,Anita,Bengaluru,Karnataka,Office Supplies,Pen,5,4138,342,20348,4389.07,Express,UPI,No,March,2025
+1550,2025-01-27,Naveen,Hyderabad,Telangana,Electronics,Headphones,1,33288,580,32708,9057.41,Same Day,Net Banking,No,January,2025
+1551,2025-10-24,Meena,Kolkata,West Bengal,Electronics,Mouse,6,16577,932,98530,10008.1,Same Day,Net Banking,No,October,2025
+1552,2025-07-12,Deepa,Mumbai,Maharashtra,Furniture,Cupboard,8,29564,1770,234742,66698.46,Express,Credit Card,No,July,2025
+1553,2025-07-11,Arjun,Ahmedabad,Gujarat,Office Supplies,Notebook,6,5523,130,33008,2873.7,Same Day,UPI,No,July,2025
+1554,2025-03-11,Sneha,Ahmedabad,Gujarat,Furniture,Desk,3,23516,1208,69340,14755.55,Same Day,Cash,No,March,2025
+1555,2025-10-23,Naveen,Chennai,Tamil Nadu,Electronics,Monitor,9,33561,3878,298171,78758.17,Express,UPI,No,October,2025
+1556,2025-05-07,Deepa,Pune,Maharashtra,Furniture,Cupboard,4,39782,4699,154429,42871.87,Express,UPI,Yes,May,2025
+1557,2025-08-29,Divya,Bengaluru,Karnataka,Furniture,Cupboard,7,7422,1014,50940,6770.56,Same Day,UPI,No,August,2025
+1558,2025-04-22,Arjun,Pune,Maharashtra,Furniture,Table,2,32443,2497,62389,7211.96,Express,Cash,No,April,2025
+1559,2025-01-13,Pooja,Ahmedabad,Gujarat,Electronics,Headphones,7,13620,950,94390,22168.29,Standard,UPI,No,January,2025
+1560,2025-12-20,Meena,Jaipur,Rajasthan,Electronics,Tablet,7,50841,5017,350870,69940.93,Standard,UPI,No,December,2025
+1561,2025-06-21,Anita,Jaipur,Rajasthan,Office Supplies,Pen,1,6009,476,5533,1196.29,Express,Debit Card,No,June,2025
+1562,2025-11-28,Naveen,Mumbai,Maharashtra,Office Supplies,Printer,4,3929,552,15164,1591.96,Express,Cash,No,November,2025
+1563,2025-04-26,Meena,Pune,Maharashtra,Furniture,Cupboard,7,4569,381,31602,4928.33,Express,Cash,No,April,2025
+1564,2025-03-04,Ajay,Jaipur,Rajasthan,Office Supplies,Printer,5,13125,1378,64247,18501.87,Standard,Credit Card,No,March,2025
+1565,2025-02-14,Kiran,Kolkata,West Bengal,Electronics,Tablet,2,8667,229,17105,3991.59,Express,Credit Card,No,February,2025
+1566,2025-09-24,Rahul,Delhi,Delhi,Furniture,Bed,9,32057,3441,285072,50642.82,Same Day,UPI,No,September,2025
+1567,2025-04-07,Kiran,Bengaluru,Karnataka,Electronics,Headphones,9,43749,4740,389001,60456.34,Same Day,Debit Card,No,April,2025
+1568,2025-10-31,Divya,Jaipur,Rajasthan,Furniture,Desk,5,9647,627,47608,5607.37,Express,Credit Card,No,October,2025
+1569,2025-07-10,Vinay,Bengaluru,Karnataka,Electronics,Tablet,5,31379,1317,155578,36809.55,Express,Credit Card,No,July,2025
+1570,2025-12-29,Arjun,Hyderabad,Telangana,Electronics,Laptop,1,22250,1805,20445,2806.89,Standard,Credit Card,No,December,2025
+1571,2025-12-29,Anita,Pune,Maharashtra,Furniture,Table,6,36380,4371,213909,31304.12,Standard,Net Banking,No,December,2025
+1572,2025-03-16,Pooja,Pune,Maharashtra,Electronics,Laptop,9,34753,2421,310356,57186.3,Express,Cash,No,March,2025
+1573,2025-10-17,Pooja,Pune,Maharashtra,Office Supplies,Notebook,8,11128,1128,87896,9291.73,Standard,Net Banking,No,October,2025
+1574,2025-04-23,Pooja,Pune,Maharashtra,Electronics,Tablet,1,41355,4312,37043,4773.79,Express,Credit Card,Yes,April,2025
+1575,2025-02-12,Naveen,Ahmedabad,Gujarat,Office Supplies,Printer,2,3205,251,6159,923.28,Same Day,Cash,Yes,February,2025
+1576,2025-12-08,Suresh,Kolkata,West Bengal,Electronics,Mouse,7,25724,49,180019,25674.86,Express,Debit Card,No,December,2025
+1577,2025-10-15,Kiran,Chennai,Tamil Nadu,Office Supplies,Pen,7,4748,167,33069,8506.93,Express,Net Banking,No,October,2025
+1578,2025-10-28,Manoj,Mumbai,Maharashtra,Electronics,Mobile,5,32604,541,162479,46354.23,Same Day,Net Banking,No,October,2025
+1579,2025-01-04,Ramesh,Delhi,Delhi,Furniture,Table,9,38218,1121,342841,42456.29,Express,Debit Card,No,January,2025
+1580,2025-09-09,Anita,Delhi,Delhi,Office Supplies,Pen,8,3698,27,29557,7509.5,Standard,Debit Card,No,September,2025
+1581,2025-11-24,Ajay,Mumbai,Maharashtra,Office Supplies,Printer,5,8079,501,39894,3441.15,Express,Net Banking,No,November,2025
+1582,2025-11-03,Suresh,Kochi,Kerala,Furniture,Cupboard,7,17902,1949,123365,36310.87,Standard,Debit Card,No,November,2025
+1583,2025-10-22,Rahul,Delhi,Delhi,Electronics,Keyboard,1,11077,1419,9658,1060.54,Standard,UPI,No,October,2025
+1584,2025-07-04,Ramesh,Pune,Maharashtra,Electronics,Tablet,5,36208,1587,179453,44615.13,Standard,UPI,No,July,2025
+1585,2025-03-27,Naveen,Pune,Maharashtra,Furniture,Bed,5,24758,2188,121602,25245.82,Standard,UPI,No,March,2025
+1586,2025-09-23,Vinay,Pune,Maharashtra,Furniture,Desk,6,7712,316,45956,8765.84,Standard,Cash,No,September,2025
+1587,2025-12-20,Divya,Jaipur,Rajasthan,Office Supplies,Printer,2,1271,29,2513,653.75,Standard,Net Banking,No,December,2025
+1588,2025-06-09,Suresh,Hyderabad,Telangana,Furniture,Cupboard,9,23416,2907,207837,30558.39,Same Day,UPI,No,June,2025
+1589,2025-03-07,Arjun,Chennai,Tamil Nadu,Furniture,Table,4,6151,707,23897,5923.23,Standard,UPI,Yes,March,2025
+1590,2025-09-05,Ramesh,Bengaluru,Karnataka,Electronics,Laptop,1,53473,485,52988,9707.3,Express,UPI,No,September,2025
+1591,2025-06-04,Rahul,Mumbai,Maharashtra,Electronics,Keyboard,4,40009,5493,154543,24315.39,Standard,Credit Card,No,June,2025
+1592,2025-10-24,Suresh,Pune,Maharashtra,Electronics,Headphones,9,52670,4671,469359,44605.13,Same Day,UPI,No,October,2025
+1593,2025-04-22,Ravi,Delhi,Delhi,Electronics,Headphones,9,1783,258,15789,4220.17,Express,Debit Card,No,April,2025
+1594,2025-04-05,Pooja,Mumbai,Maharashtra,Electronics,Headphones,6,26378,2106,156162,20310.73,Standard,Debit Card,No,April,2025
+1595,2025-08-27,Sneha,Jaipur,Rajasthan,Electronics,Monitor,6,47685,5915,280195,24918.83,Express,Net Banking,No,August,2025
+1596,2025-07-17,Vinay,Ahmedabad,Gujarat,Office Supplies,Printer,5,3720,417,18183,2617.07,Express,Credit Card,No,July,2025
+1597,2025-09-01,Suresh,Hyderabad,Telangana,Electronics,Mouse,8,45546,3588,360780,70346.95,Same Day,UPI,No,September,2025
+1598,2025-03-15,Kavya,Kolkata,West Bengal,Office Supplies,Printer,2,1080,93,2067,608.83,Express,Credit Card,No,March,2025
+1599,2025-07-26,Sneha,Chennai,Tamil Nadu,Furniture,Bed,8,39136,2236,310852,76589.78,Same Day,Net Banking,No,July,2025
+1600,2025-09-01,Manoj,Kolkata,West Bengal,Furniture,Cupboard,5,30794,1000,152970,20674.17,Express,Credit Card,No,September,2025
+1601,2025-01-16,Sneha,Bengaluru,Karnataka,Electronics,Monitor,1,13237,1391,11846,1799.77,Express,Cash,No,January,2025
+1602,2025-02-19,Kiran,Jaipur,Rajasthan,Furniture,Desk,4,33630,4135,130385,17936.59,Express,Cash,No,February,2025
+1603,2025-01-10,Anita,Kolkata,West Bengal,Electronics,Monitor,8,22114,1882,175030,15387.91,Standard,Cash,No,January,2025
+1604,2025-12-28,Priya,Ahmedabad,Gujarat,Furniture,Table,5,26498,3129,129361,13461.83,Same Day,Net Banking,No,December,2025
+1605,2025-12-17,Naveen,Kochi,Kerala,Furniture,Desk,9,11243,114,101073,16788.7,Express,Cash,No,December,2025
+1606,2025-11-12,Suresh,Delhi,Delhi,Furniture,Chair,1,3956,375,3581,561.33,Same Day,Cash,Yes,November,2025
+1607,2025-11-17,Meena,Kolkata,West Bengal,Electronics,Monitor,6,24920,231,149289,33660.61,Standard,Credit Card,No,November,2025
+1608,2025-10-31,Kiran,Mumbai,Maharashtra,Furniture,Chair,6,2291,166,13580,1198.07,Same Day,Net Banking,No,October,2025
+1609,2025-09-21,Ramesh,Delhi,Delhi,Electronics,Mouse,8,40034,3094,317178,65173.03,Express,Cash,No,September,2025
+1610,2025-09-08,Sneha,Chennai,Tamil Nadu,Furniture,Desk,9,23252,2518,206750,30163.71,Express,Credit Card,No,September,2025
+1611,2025-11-22,Kiran,Jaipur,Rajasthan,Electronics,Tablet,5,4615,411,22664,5824.94,Same Day,UPI,No,November,2025
+1612,2025-02-18,Swathi,Pune,Maharashtra,Furniture,Chair,10,35803,3498,354532,44721.59,Standard,Debit Card,No,February,2025
+1613,2025-06-03,Ramesh,Jaipur,Rajasthan,Furniture,Table,7,17466,2110,120152,21592.55,Same Day,Credit Card,Yes,June,2025
+1614,2025-11-18,Divya,Hyderabad,Telangana,Office Supplies,Pen,4,4409,653,16983,3349.02,Same Day,Net Banking,No,November,2025
+1615,2025-11-17,Anita,Jaipur,Rajasthan,Electronics,Tablet,8,11182,1528,87928,20290.92,Express,Net Banking,No,November,2025
+1616,2025-06-13,Kiran,Chennai,Tamil Nadu,Furniture,Sofa,5,11524,1406,56214,11932.61,Express,Credit Card,No,June,2025
+1617,2025-03-18,Ravi,Bengaluru,Karnataka,Electronics,Headphones,5,31919,3572,156023,26967.67,Standard,Credit Card,No,March,2025
+1618,2025-05-20,Arjun,Bengaluru,Karnataka,Furniture,Sofa,9,3767,497,33406,8421.37,Standard,UPI,No,May,2025
+1619,2025-11-05,Vinay,Mumbai,Maharashtra,Furniture,Sofa,2,10211,229,20193,4151.97,Same Day,UPI,No,November,2025
+1620,2025-12-07,Swathi,Jaipur,Rajasthan,Furniture,Desk,2,9013,641,17385,2650.22,Same Day,Net Banking,No,December,2025
+1621,2025-08-05,Ravi,Hyderabad,Telangana,Electronics,Mobile,4,19492,1041,76927,20757.83,Standard,Net Banking,No,August,2025
+1622,2025-07-11,Sneha,Pune,Maharashtra,Office Supplies,Pen,8,4570,148,36412,5820.81,Same Day,Debit Card,No,July,2025
+1623,2025-01-11,Manoj,Bengaluru,Karnataka,Office Supplies,Printer,1,4164,565,3599,592.51,Same Day,Debit Card,No,January,2025
+1624,2025-10-01,Deepa,Ahmedabad,Gujarat,Furniture,Chair,7,20719,3099,141934,18707.09,Standard,Credit Card,No,October,2025
+1625,2025-11-20,Meena,Kolkata,West Bengal,Electronics,Tablet,2,55449,6765,104133,29556.01,Express,Net Banking,No,November,2025
+1626,2025-03-24,Asha,Jaipur,Rajasthan,Electronics,Tablet,7,40960,2676,284044,51047.7,Standard,UPI,No,March,2025
+1627,2025-11-19,Pooja,Hyderabad,Telangana,Electronics,Monitor,4,42676,4717,165987,16281.84,Standard,Credit Card,No,November,2025
+1628,2025-11-29,Arjun,Kochi,Kerala,Office Supplies,Pen,6,14331,546,85440,11735.15,Same Day,Cash,No,November,2025
+1629,2025-05-25,Ravi,Mumbai,Maharashtra,Furniture,Sofa,3,25728,3622,73562,15115.96,Standard,UPI,No,May,2025
+1630,2025-11-28,Manoj,Chennai,Tamil Nadu,Electronics,Monitor,4,18656,1642,72982,15761.26,Same Day,Debit Card,No,November,2025
+1631,2025-02-15,Suresh,Hyderabad,Telangana,Office Supplies,Notebook,1,7149,929,6220,1629.62,Express,UPI,No,February,2025
+1632,2025-04-15,Ravi,Delhi,Delhi,Furniture,Bed,8,9532,423,75833,16077.98,Express,Credit Card,No,April,2025
+1633,2025-04-03,Ramesh,Hyderabad,Telangana,Electronics,Tablet,5,16932,1017,83643,13493.31,Same Day,Net Banking,No,April,2025
+1634,2025-01-06,Ajay,Hyderabad,Telangana,Furniture,Bed,7,14907,1570,102779,24241.42,Same Day,Cash,No,January,2025
+1635,2025-02-07,Sneha,Jaipur,Rajasthan,Electronics,Laptop,6,16890,1451,99889,29895.05,Same Day,Cash,Yes,February,2025
+1636,2025-01-03,Asha,Jaipur,Rajasthan,Office Supplies,Pen,5,2186,286,10644,947.82,Standard,Debit Card,No,January,2025
+1637,2025-09-15,Ajay,Pune,Maharashtra,Furniture,Table,2,35761,1161,70361,9659.81,Express,UPI,No,September,2025
+1638,2025-09-13,Asha,Pune,Maharashtra,Furniture,Sofa,5,18285,1282,90143,15853.5,Standard,Debit Card,No,September,2025
+1639,2025-03-19,Naveen,Ahmedabad,Gujarat,Electronics,Mobile,3,5076,36,15192,2787.04,Standard,Net Banking,No,March,2025
+1640,2025-03-01,Ajay,Bengaluru,Karnataka,Furniture,Sofa,9,30999,921,278070,73990.1,Standard,UPI,No,March,2025
+1641,2025-02-17,Ravi,Delhi,Delhi,Electronics,Headphones,3,50647,2234,149707,30527.42,Same Day,Cash,No,February,2025
+1642,2025-10-26,Rahul,Jaipur,Rajasthan,Office Supplies,Notebook,7,12607,1020,87229,19968.45,Express,UPI,No,October,2025
+1643,2025-12-15,Sneha,Kolkata,West Bengal,Furniture,Cupboard,2,22203,118,44288,4332.87,Same Day,Net Banking,No,December,2025
+1644,2025-11-18,Asha,Kochi,Kerala,Office Supplies,Notebook,6,5343,749,31309,9391.47,Same Day,Credit Card,No,November,2025
+1645,2025-01-25,Vinay,Pune,Maharashtra,Electronics,Mouse,2,37358,3267,71449,9726.79,Standard,Net Banking,No,January,2025
+1646,2025-01-11,Ravi,Hyderabad,Telangana,Furniture,Desk,5,11101,611,54894,10319.3,Express,Debit Card,No,January,2025
+1647,2025-03-09,Suresh,Mumbai,Maharashtra,Furniture,Cupboard,4,30192,3179,117589,21732.41,Same Day,Cash,No,March,2025
+1648,2025-02-16,Ramesh,Pune,Maharashtra,Office Supplies,Notebook,7,1542,10,10784,2080.61,Express,Credit Card,No,February,2025
+1649,2025-09-11,Divya,Jaipur,Rajasthan,Electronics,Tablet,8,30162,3912,237384,34678.6,Standard,Debit Card,No,September,2025
+1650,2025-09-25,Ramesh,Delhi,Delhi,Office Supplies,Notebook,9,8431,220,75659,14552.51,Express,UPI,No,September,2025
+1651,2025-12-05,Swathi,Delhi,Delhi,Furniture,Sofa,10,33993,933,338997,82346.97,Express,Credit Card,No,December,2025
+1652,2025-07-21,Anita,Mumbai,Maharashtra,Furniture,Bed,5,39483,3727,193688,47766.94,Express,Cash,No,July,2025
+1653,2025-06-24,Priya,Chennai,Tamil Nadu,Electronics,Laptop,10,18494,2188,182752,15340.45,Express,UPI,Yes,June,2025
+1654,2025-03-29,Ajay,Ahmedabad,Gujarat,Office Supplies,Pen,10,4981,633,49177,12731.39,Same Day,Debit Card,No,March,2025
+1655,2025-06-04,Kiran,Hyderabad,Telangana,Electronics,Laptop,4,8834,385,34951,9401.21,Standard,Net Banking,No,June,2025
+1656,2025-11-29,Deepa,Kolkata,West Bengal,Office Supplies,Printer,4,12631,949,49575,5581.97,Express,UPI,No,November,2025
+1657,2025-03-27,Arjun,Ahmedabad,Gujarat,Furniture,Desk,1,30459,1987,28472,3538.91,Same Day,Net Banking,Yes,March,2025
+1658,2025-06-20,Rahul,Mumbai,Maharashtra,Office Supplies,Printer,7,12096,1185,83487,17622.83,Same Day,Debit Card,Yes,June,2025
+1659,2025-09-07,Kavya,Ahmedabad,Gujarat,Office Supplies,Printer,10,3819,62,38128,7481.78,Express,Cash,No,September,2025
+1660,2025-10-11,Kiran,Delhi,Delhi,Office Supplies,Pen,8,10222,1323,80453,12573.85,Same Day,Net Banking,Yes,October,2025
+1661,2025-03-24,Vinay,Chennai,Tamil Nadu,Furniture,Sofa,8,34268,4814,269330,75411.17,Express,Cash,No,March,2025
+1662,2025-03-09,Vinay,Kolkata,West Bengal,Furniture,Bed,6,31954,1327,190397,41279.08,Express,UPI,No,March,2025
+1663,2025-03-08,Priya,Chennai,Tamil Nadu,Electronics,Keyboard,8,8112,621,64275,8461.04,Same Day,UPI,Yes,March,2025
+1664,2025-07-03,Asha,Pune,Maharashtra,Office Supplies,Notebook,3,543,8,1621,250.12,Standard,Cash,No,July,2025
+1665,2025-03-03,Naveen,Chennai,Tamil Nadu,Furniture,Sofa,6,24281,191,145495,36289.49,Same Day,Debit Card,No,March,2025
+1666,2025-12-20,Divya,Kochi,Kerala,Office Supplies,Notebook,1,13808,454,13354,3931.75,Same Day,Cash,No,December,2025
+1667,2025-10-15,Anita,Jaipur,Rajasthan,Electronics,Mobile,2,58573,5925,111221,12740.05,Express,Net Banking,No,October,2025
+1668,2025-09-13,Sneha,Hyderabad,Telangana,Office Supplies,Pen,6,2034,103,12101,2137.08,Express,UPI,No,September,2025
+1669,2025-08-31,Meena,Delhi,Delhi,Office Supplies,Notebook,2,11737,1545,21929,3756.48,Same Day,Credit Card,No,August,2025
+1670,2025-09-29,Ramesh,Chennai,Tamil Nadu,Electronics,Headphones,7,28593,3758,196393,56837.1,Same Day,Debit Card,Yes,September,2025
+1671,2025-08-15,Arjun,Bengaluru,Karnataka,Office Supplies,Printer,2,5177,411,9943,2943.41,Standard,Net Banking,Yes,August,2025
+1672,2025-07-21,Anita,Hyderabad,Telangana,Office Supplies,Notebook,9,6606,907,58547,13453.61,Same Day,Debit Card,No,July,2025
+1673,2025-06-26,Rahul,Delhi,Delhi,Office Supplies,Printer,3,7330,420,21570,5937.52,Same Day,Cash,No,June,2025
+1674,2025-12-24,Suresh,Kolkata,West Bengal,Electronics,Tablet,2,3922,399,7445,1783.24,Same Day,Credit Card,No,December,2025
+1675,2025-10-04,Vinay,Chennai,Tamil Nadu,Electronics,Keyboard,9,21963,3100,194567,42775.71,Standard,UPI,No,October,2025
+1676,2025-10-31,Asha,Chennai,Tamil Nadu,Furniture,Bed,7,8237,122,57537,15255.84,Express,Cash,No,October,2025
+1677,2025-03-05,Anita,Mumbai,Maharashtra,Furniture,Sofa,10,1341,86,13324,3947.22,Same Day,Cash,No,March,2025
+1678,2025-11-18,Naveen,Kochi,Kerala,Electronics,Tablet,5,20147,573,100162,23754.14,Same Day,Credit Card,No,November,2025
+1679,2025-06-17,Divya,Kochi,Kerala,Electronics,Headphones,6,31273,3487,184151,48294.76,Standard,UPI,Yes,June,2025
+1680,2025-08-06,Arjun,Ahmedabad,Gujarat,Electronics,Monitor,2,25702,2409,48995,9944.67,Express,Debit Card,No,August,2025
+1681,2025-09-13,Ramesh,Ahmedabad,Gujarat,Office Supplies,Pen,7,2384,258,16430,1773.9,Same Day,Net Banking,No,September,2025
+1682,2025-12-27,Divya,Jaipur,Rajasthan,Electronics,Mouse,4,31347,1284,124104,35704.14,Express,UPI,No,December,2025
+1683,2025-07-29,Sneha,Mumbai,Maharashtra,Furniture,Cupboard,5,35260,964,175336,28355.83,Express,Debit Card,No,July,2025
+1684,2025-09-06,Rahul,Hyderabad,Telangana,Electronics,Headphones,10,29140,2499,288901,79618.97,Standard,Credit Card,No,September,2025
+1685,2025-01-02,Sneha,Jaipur,Rajasthan,Furniture,Chair,1,32534,2537,29997,6133.43,Express,Net Banking,No,January,2025
+1686,2025-11-07,Arjun,Hyderabad,Telangana,Office Supplies,Printer,8,10951,919,86689,9776.45,Same Day,Debit Card,No,November,2025
+1687,2025-11-16,Manoj,Kolkata,West Bengal,Furniture,Table,7,36454,3629,251549,60849.91,Same Day,UPI,No,November,2025
+1688,2025-12-29,Rahul,Kochi,Kerala,Office Supplies,Printer,5,10569,1145,51700,5104.52,Same Day,Cash,No,December,2025
+1689,2025-01-28,Swathi,Jaipur,Rajasthan,Electronics,Headphones,8,34440,4356,271164,32415.91,Standard,Debit Card,No,January,2025
+1690,2025-05-06,Swathi,Ahmedabad,Gujarat,Electronics,Headphones,9,41270,4824,366606,32956.56,Standard,Debit Card,No,May,2025
+1691,2025-04-03,Ramesh,Bengaluru,Karnataka,Office Supplies,Pen,7,1898,50,13236,2636.5,Express,Credit Card,No,April,2025
+1692,2025-05-11,Kiran,Hyderabad,Telangana,Furniture,Desk,3,22318,111,66843,15836.85,Express,Net Banking,No,May,2025
+1693,2025-06-13,Arjun,Kolkata,West Bengal,Furniture,Sofa,7,8927,414,62075,8238.41,Same Day,Cash,No,June,2025
+1694,2025-09-10,Divya,Jaipur,Rajasthan,Furniture,Chair,5,21862,2265,107045,18150.21,Express,UPI,No,September,2025
+1695,2025-11-21,Deepa,Bengaluru,Karnataka,Furniture,Cupboard,10,7652,1136,75384,16836.35,Standard,Debit Card,No,November,2025
+1696,2025-07-28,Pooja,Mumbai,Maharashtra,Office Supplies,Printer,4,6136,553,23991,7119.76,Standard,Cash,No,July,2025
+1697,2025-10-12,Pooja,Bengaluru,Karnataka,Electronics,Headphones,8,55853,2742,444082,35579.6,Express,Debit Card,No,October,2025
+1698,2025-05-09,Kavya,Pune,Maharashtra,Office Supplies,Notebook,10,4629,46,46244,5341.72,Same Day,Cash,No,May,2025
+1699,2025-06-03,Kiran,Kolkata,West Bengal,Office Supplies,Notebook,3,4598,442,13352,1687.52,Same Day,Debit Card,No,June,2025
+1700,2025-11-22,Asha,Ahmedabad,Gujarat,Furniture,Table,6,14803,1345,87473,7303.33,Same Day,Credit Card,Yes,November,2025
+1701,2025-11-08,Ajay,Bengaluru,Karnataka,Electronics,Mouse,3,28577,4005,81726,20246.99,Same Day,UPI,No,November,2025
+1702,2025-10-03,Rahul,Ahmedabad,Gujarat,Office Supplies,Notebook,6,13577,1231,80231,12736.87,Standard,UPI,No,October,2025
+1703,2025-08-25,Suresh,Chennai,Tamil Nadu,Furniture,Chair,4,2296,143,9041,2076.92,Same Day,Debit Card,No,August,2025
+1704,2025-02-16,Manoj,Delhi,Delhi,Office Supplies,Notebook,4,622,35,2453,462.2,Same Day,Cash,No,February,2025
+1705,2025-01-04,Ravi,Kolkata,West Bengal,Electronics,Headphones,5,38796,1396,192584,38785.02,Same Day,Cash,No,January,2025
+1706,2025-10-17,Priya,Mumbai,Maharashtra,Office Supplies,Notebook,2,9357,466,18248,4996.68,Same Day,Debit Card,No,October,2025
+1707,2025-12-14,Rahul,Jaipur,Rajasthan,Office Supplies,Pen,9,52,6,462,102.11,Same Day,UPI,No,December,2025
+1708,2025-08-10,Ramesh,Delhi,Delhi,Electronics,Mouse,9,32078,4237,284465,70258.52,Same Day,Credit Card,Yes,August,2025
+1709,2025-05-23,Ramesh,Jaipur,Rajasthan,Furniture,Sofa,1,13753,335,13418,3671.46,Standard,Credit Card,No,May,2025
+1710,2025-02-08,Deepa,Chennai,Tamil Nadu,Electronics,Tablet,5,5618,491,27599,4830.62,Standard,Cash,No,February,2025
+1711,2025-05-09,Deepa,Mumbai,Maharashtra,Furniture,Table,6,4567,341,27061,5258.72,Standard,UPI,No,May,2025
+1712,2025-11-14,Pooja,Mumbai,Maharashtra,Office Supplies,Pen,10,1014,8,10132,1651.79,Same Day,UPI,No,November,2025
+1713,2025-02-01,Pooja,Bengaluru,Karnataka,Furniture,Cupboard,7,7673,114,53597,10882.16,Express,Net Banking,No,February,2025
+1714,2025-02-19,Manoj,Kolkata,West Bengal,Electronics,Headphones,10,53107,3145,527925,96148.87,Express,Cash,No,February,2025
+1715,2025-02-21,Meena,Bengaluru,Karnataka,Furniture,Cupboard,6,13614,210,81474,6738.18,Same Day,UPI,No,February,2025
+1716,2025-04-10,Swathi,Hyderabad,Telangana,Office Supplies,Printer,5,7907,910,38625,4669.88,Standard,UPI,Yes,April,2025
+1717,2025-03-07,Vinay,Kochi,Kerala,Furniture,Cupboard,6,39251,4433,231073,57908.98,Standard,Net Banking,No,March,2025
+1718,2025-11-05,Meena,Delhi,Delhi,Furniture,Chair,9,10476,486,93798,17968.29,Same Day,UPI,No,November,2025
+1719,2025-06-26,Ravi,Chennai,Tamil Nadu,Office Supplies,Notebook,2,10962,974,20950,4878.25,Express,Cash,No,June,2025
+1720,2025-10-24,Swathi,Pune,Maharashtra,Office Supplies,Pen,7,1737,232,11927,3253.01,Standard,Net Banking,No,October,2025
+1721,2025-01-02,Deepa,Chennai,Tamil Nadu,Furniture,Cupboard,4,32506,2715,127309,32794.76,Express,Credit Card,No,January,2025
+1722,2025-04-05,Rahul,Pune,Maharashtra,Electronics,Laptop,6,3467,145,20657,2973.1,Standard,Cash,No,April,2025
+1723,2025-01-23,Rahul,Chennai,Tamil Nadu,Electronics,Tablet,3,15848,713,46831,7247.56,Same Day,Credit Card,No,January,2025
+1724,2025-04-11,Rahul,Hyderabad,Telangana,Furniture,Chair,1,9994,1341,8653,2191.21,Standard,Debit Card,No,April,2025
+1725,2025-06-06,Pooja,Chennai,Tamil Nadu,Furniture,Sofa,3,29424,535,87737,9306.13,Standard,Credit Card,No,June,2025
+1726,2025-09-30,Kavya,Pune,Maharashtra,Furniture,Cupboard,7,17026,2523,116659,24406.43,Same Day,Debit Card,No,September,2025
+1727,2025-06-17,Deepa,Bengaluru,Karnataka,Office Supplies,Pen,3,9589,1001,27766,3499.41,Standard,Net Banking,No,June,2025
+1728,2025-02-03,Priya,Jaipur,Rajasthan,Furniture,Bed,9,33675,3803,299272,35726.99,Same Day,Debit Card,No,February,2025
+1729,2025-12-22,Ajay,Ahmedabad,Gujarat,Furniture,Sofa,10,39271,299,392411,49280.51,Standard,Net Banking,No,December,2025
+1730,2025-07-22,Ravi,Delhi,Delhi,Furniture,Desk,10,25517,2255,252915,24949.3,Standard,Debit Card,No,July,2025
+1731,2025-09-23,Suresh,Chennai,Tamil Nadu,Office Supplies,Notebook,8,7001,923,55085,10072.91,Express,Debit Card,No,September,2025
+1732,2025-06-12,Asha,Kolkata,West Bengal,Electronics,Mobile,8,16821,310,134258,21347.08,Standard,Debit Card,No,June,2025
+1733,2025-09-20,Naveen,Mumbai,Maharashtra,Furniture,Table,2,5675,39,11311,2263.62,Express,Credit Card,No,September,2025
+1734,2025-05-09,Vinay,Delhi,Delhi,Electronics,Mouse,10,10535,534,104816,8582.07,Express,Debit Card,No,May,2025
+1735,2025-07-26,Kavya,Kochi,Kerala,Office Supplies,Notebook,8,12490,305,99615,26936.15,Standard,Credit Card,No,July,2025
+1736,2025-08-31,Deepa,Jaipur,Rajasthan,Office Supplies,Printer,8,5601,810,43998,4351.08,Standard,Net Banking,No,August,2025
+1737,2025-04-18,Pooja,Ahmedabad,Gujarat,Office Supplies,Notebook,6,14335,525,85485,12585.6,Same Day,UPI,No,April,2025
+1738,2025-12-04,Suresh,Pune,Maharashtra,Electronics,Monitor,7,46442,6378,318716,73914.73,Express,Debit Card,No,December,2025
+1739,2025-01-12,Swathi,Bengaluru,Karnataka,Electronics,Mobile,6,38736,3202,229214,67764.34,Standard,Net Banking,No,January,2025
+1740,2025-10-01,Kavya,Chennai,Tamil Nadu,Furniture,Chair,6,30591,2495,181051,18198.0,Standard,Cash,No,October,2025
+1741,2025-01-17,Manoj,Ahmedabad,Gujarat,Electronics,Mobile,4,6054,210,24006,3151.24,Same Day,Cash,No,January,2025
+1742,2025-08-21,Anita,Pune,Maharashtra,Office Supplies,Notebook,3,6427,160,19121,5692.53,Standard,Cash,No,August,2025
+1743,2025-09-02,Kiran,Kolkata,West Bengal,Electronics,Mobile,4,21800,2906,84294,19071.89,Standard,Cash,No,September,2025
+1744,2025-06-08,Swathi,Chennai,Tamil Nadu,Office Supplies,Printer,8,141,4,1124,200.14,Express,Cash,No,June,2025
+1745,2025-09-27,Meena,Kochi,Kerala,Furniture,Desk,8,3561,93,28395,4070.16,Express,Debit Card,No,September,2025
+1746,2025-07-20,Manoj,Hyderabad,Telangana,Furniture,Table,3,29316,3151,84797,23775.66,Standard,Cash,No,July,2025
+1747,2025-07-21,Anita,Chennai,Tamil Nadu,Electronics,Tablet,9,20629,2975,182686,43649.18,Standard,Net Banking,No,July,2025
+1748,2025-10-11,Sneha,Pune,Maharashtra,Electronics,Headphones,2,34556,3694,65418,7605.8,Standard,Cash,Yes,October,2025
+1749,2025-08-25,Rahul,Mumbai,Maharashtra,Office Supplies,Printer,8,12241,817,97111,26051.98,Express,UPI,Yes,August,2025
+1750,2025-05-09,Sneha,Hyderabad,Telangana,Furniture,Bed,8,31235,676,249204,50003.85,Standard,Net Banking,No,May,2025
+1751,2025-08-30,Asha,Hyderabad,Telangana,Electronics,Headphones,1,41279,2409,38870,4171.27,Same Day,Net Banking,No,August,2025
+1752,2025-02-09,Rahul,Delhi,Delhi,Electronics,Monitor,6,13161,70,78896,21806.17,Same Day,Credit Card,No,February,2025
+1753,2025-12-23,Anita,Jaipur,Rajasthan,Office Supplies,Printer,2,7294,107,14481,3064.25,Standard,Net Banking,No,December,2025
+1754,2025-05-08,Suresh,Chennai,Tamil Nadu,Electronics,Laptop,1,29135,2761,26374,6870.84,Same Day,UPI,No,May,2025
+1755,2025-02-19,Priya,Hyderabad,Telangana,Electronics,Monitor,9,8557,1151,75862,16529.8,Same Day,Credit Card,No,February,2025
+1756,2025-07-22,Ramesh,Mumbai,Maharashtra,Electronics,Mobile,2,24868,61,49675,8368.78,Express,UPI,No,July,2025
+1757,2025-04-19,Pooja,Chennai,Tamil Nadu,Electronics,Mouse,5,44094,551,219919,60434.01,Express,Debit Card,No,April,2025
+1758,2025-09-13,Sneha,Jaipur,Rajasthan,Office Supplies,Notebook,5,10356,1426,50354,8332.8,Same Day,Credit Card,No,September,2025
+1759,2025-03-31,Meena,Ahmedabad,Gujarat,Electronics,Tablet,1,41380,3132,38248,7359.9,Same Day,Credit Card,No,March,2025
+1760,2025-10-28,Rahul,Chennai,Tamil Nadu,Electronics,Keyboard,2,21740,1755,41725,10289.14,Same Day,UPI,Yes,October,2025
+1761,2025-03-12,Suresh,Ahmedabad,Gujarat,Furniture,Table,3,14394,155,43027,5695.66,Same Day,Cash,No,March,2025
+1762,2025-06-18,Arjun,Delhi,Delhi,Furniture,Bed,1,28190,2363,25827,6330.75,Standard,Debit Card,No,June,2025
+1763,2025-05-05,Ravi,Jaipur,Rajasthan,Electronics,Mouse,4,54023,7149,208943,34251.38,Express,Credit Card,No,May,2025
+1764,2025-11-19,Rahul,Mumbai,Maharashtra,Furniture,Chair,4,10275,257,40843,4091.94,Same Day,Cash,No,November,2025
+1765,2025-05-01,Divya,Mumbai,Maharashtra,Furniture,Bed,8,11758,404,93660,12539.53,Standard,Cash,No,May,2025
+1766,2025-06-05,Vinay,Kochi,Kerala,Furniture,Bed,4,32534,2945,127191,21318.96,Standard,Net Banking,No,June,2025
+1767,2025-08-05,Divya,Kochi,Kerala,Office Supplies,Pen,3,344,48,984,161.29,Standard,Debit Card,No,August,2025
+1768,2025-10-03,Arjun,Jaipur,Rajasthan,Office Supplies,Notebook,5,5031,464,24691,3513.77,Same Day,Cash,No,October,2025
+1769,2025-02-06,Meena,Hyderabad,Telangana,Office Supplies,Pen,4,88,0,352,94.89,Same Day,Debit Card,No,February,2025
+1770,2025-07-27,Ramesh,Kolkata,West Bengal,Office Supplies,Pen,7,10522,1204,72450,6931.4,Standard,UPI,No,July,2025
+1771,2025-10-17,Priya,Chennai,Tamil Nadu,Furniture,Sofa,6,33022,3016,195116,45504.99,Same Day,Net Banking,No,October,2025
+1772,2025-05-07,Deepa,Ahmedabad,Gujarat,Electronics,Headphones,6,42850,5453,251647,55858.93,Express,Cash,No,May,2025
+1773,2025-12-15,Arjun,Delhi,Delhi,Electronics,Keyboard,10,44924,956,448284,111897.91,Same Day,Net Banking,No,December,2025
+1774,2025-12-28,Swathi,Mumbai,Maharashtra,Office Supplies,Notebook,7,4163,309,28832,5482.18,Same Day,Net Banking,No,December,2025
+1775,2025-06-07,Ramesh,Mumbai,Maharashtra,Electronics,Mouse,10,52401,1169,522841,72771.46,Standard,Net Banking,No,June,2025
+1776,2025-01-04,Priya,Ahmedabad,Gujarat,Electronics,Laptop,2,52208,3414,101002,22623.91,Same Day,Net Banking,No,January,2025
+1777,2025-04-01,Suresh,Hyderabad,Telangana,Office Supplies,Notebook,4,8254,225,32791,5874.36,Standard,Credit Card,No,April,2025
+1778,2025-01-31,Priya,Chennai,Tamil Nadu,Furniture,Desk,8,8156,340,64908,6332.3,Standard,Net Banking,No,January,2025
+1779,2025-05-22,Kiran,Pune,Maharashtra,Electronics,Keyboard,4,32819,825,130451,10708.91,Express,UPI,No,May,2025
+1780,2025-01-22,Sneha,Chennai,Tamil Nadu,Office Supplies,Notebook,7,12494,544,86914,24776.42,Express,Debit Card,No,January,2025
+1781,2025-08-08,Meena,Pune,Maharashtra,Office Supplies,Pen,6,5938,681,34947,5859.34,Same Day,UPI,No,August,2025
+1782,2025-06-19,Sneha,Bengaluru,Karnataka,Furniture,Bed,7,10100,1232,69468,7435.63,Same Day,Debit Card,No,June,2025
+1783,2025-07-08,Pooja,Kochi,Kerala,Office Supplies,Printer,8,10837,384,86312,6964.38,Same Day,Debit Card,Yes,July,2025
+1784,2025-11-21,Suresh,Bengaluru,Karnataka,Office Supplies,Pen,8,6576,756,51852,11136.27,Standard,Debit Card,No,November,2025
+1785,2025-09-01,Sneha,Kolkata,West Bengal,Furniture,Cupboard,4,10382,1065,40463,11037.15,Same Day,Cash,Yes,September,2025
+1786,2025-03-07,Ajay,Mumbai,Maharashtra,Furniture,Bed,9,31592,3655,280673,81426.4,Express,Cash,No,March,2025
+1787,2025-05-05,Ravi,Hyderabad,Telangana,Office Supplies,Printer,2,11747,59,23435,2700.93,Express,Net Banking,No,May,2025
+1788,2025-04-23,Asha,Ahmedabad,Gujarat,Office Supplies,Notebook,3,1501,203,4300,998.43,Standard,Cash,No,April,2025
+1789,2025-02-03,Meena,Kolkata,West Bengal,Office Supplies,Printer,7,14047,1789,96540,24893.65,Standard,Debit Card,No,February,2025
+1790,2025-05-29,Kiran,Mumbai,Maharashtra,Electronics,Tablet,10,13831,1506,136804,14779.19,Express,Net Banking,No,May,2025
+1791,2025-01-01,Vinay,Bengaluru,Karnataka,Office Supplies,Printer,4,6961,654,27190,6788.85,Same Day,Credit Card,No,January,2025
+1792,2025-12-06,Manoj,Kochi,Kerala,Electronics,Laptop,7,2102,235,14479,2164.67,Express,Credit Card,No,December,2025
+1793,2025-12-15,Pooja,Hyderabad,Telangana,Office Supplies,Pen,3,9832,655,28841,4267.2,Same Day,UPI,No,December,2025
+1794,2025-12-28,Swathi,Ahmedabad,Gujarat,Office Supplies,Notebook,8,983,85,7779,883.65,Same Day,Credit Card,No,December,2025
+1795,2025-12-25,Anita,Hyderabad,Telangana,Furniture,Bed,7,11432,1122,78902,13121.63,Express,Net Banking,No,December,2025
+1796,2025-07-20,Kavya,Mumbai,Maharashtra,Office Supplies,Printer,5,11506,1122,56408,9399.26,Standard,Debit Card,No,July,2025
+1797,2025-01-28,Vinay,Ahmedabad,Gujarat,Office Supplies,Notebook,10,11422,988,113232,16309.7,Standard,Credit Card,No,January,2025
+1798,2025-04-11,Rahul,Pune,Maharashtra,Office Supplies,Printer,2,6189,437,11941,2740.2,Standard,UPI,No,April,2025
+1799,2025-07-02,Ajay,Hyderabad,Telangana,Electronics,Laptop,9,44104,3553,393383,115394.94,Same Day,Net Banking,No,July,2025
+1800,2025-01-18,Sneha,Chennai,Tamil Nadu,Furniture,Desk,5,12304,1526,59994,9753.93,Same Day,UPI,No,January,2025
+1801,2025-11-29,Kavya,Delhi,Delhi,Office Supplies,Printer,8,1986,59,15829,1554.09,Express,Cash,No,November,2025
+1802,2025-01-12,Swathi,Kochi,Kerala,Office Supplies,Pen,5,13034,1214,63956,7664.57,Express,Net Banking,No,January,2025
+1803,2025-10-20,Arjun,Mumbai,Maharashtra,Furniture,Chair,9,27563,161,247906,41309.88,Same Day,Cash,No,October,2025
+1804,2025-02-02,Divya,Kochi,Kerala,Office Supplies,Printer,2,10810,240,21380,2560.17,Same Day,Credit Card,Yes,February,2025
+1805,2025-10-12,Pooja,Pune,Maharashtra,Electronics,Laptop,3,39188,1320,116244,11545.42,Express,UPI,No,October,2025
+1806,2025-03-05,Divya,Delhi,Delhi,Furniture,Cupboard,3,1005,76,2939,264.97,Same Day,Debit Card,No,March,2025
+1807,2025-08-16,Arjun,Kochi,Kerala,Furniture,Bed,6,24076,2204,142252,27359.31,Same Day,UPI,Yes,August,2025
+1808,2025-05-02,Anita,Chennai,Tamil Nadu,Electronics,Tablet,4,10295,1211,39969,6354.84,Standard,Cash,No,May,2025
+1809,2025-02-08,Naveen,Delhi,Delhi,Furniture,Desk,3,30888,2082,90582,20728.39,Same Day,Credit Card,No,February,2025
+1810,2025-04-15,Kiran,Delhi,Delhi,Office Supplies,Printer,4,9254,1346,35670,7936.92,Same Day,Cash,No,April,2025
+1811,2025-08-03,Arjun,Pune,Maharashtra,Furniture,Desk,1,17220,1106,16114,1730.91,Standard,Cash,No,August,2025
+1812,2025-02-03,Meena,Mumbai,Maharashtra,Furniture,Sofa,5,15795,40,78935,8015.72,Standard,Net Banking,No,February,2025
+1813,2025-03-05,Priya,Jaipur,Rajasthan,Office Supplies,Pen,10,1585,135,15715,2463.45,Same Day,Debit Card,No,March,2025
+1814,2025-05-19,Manoj,Mumbai,Maharashtra,Electronics,Mobile,6,50774,2827,301817,77669.19,Same Day,Cash,No,May,2025
+1815,2025-11-01,Kavya,Ahmedabad,Gujarat,Office Supplies,Notebook,5,11705,318,58207,13077.01,Standard,Net Banking,No,November,2025
+1816,2025-05-17,Anita,Pune,Maharashtra,Office Supplies,Notebook,10,3019,224,29966,8899.13,Express,Cash,No,May,2025
+1817,2025-05-22,Ramesh,Jaipur,Rajasthan,Office Supplies,Notebook,5,5027,416,24719,6168.06,Standard,UPI,No,May,2025
+1818,2025-05-03,Kiran,Hyderabad,Telangana,Office Supplies,Notebook,2,9099,1009,17189,4431.95,Standard,Net Banking,No,May,2025
+1819,2025-03-11,Ajay,Ahmedabad,Gujarat,Office Supplies,Printer,9,6663,14,59953,12924.85,Same Day,UPI,No,March,2025
+1820,2025-12-26,Naveen,Pune,Maharashtra,Electronics,Mouse,9,46331,3675,413304,120776.7,Same Day,Cash,No,December,2025
+1821,2025-03-31,Kiran,Pune,Maharashtra,Electronics,Keyboard,6,4836,388,28628,3363.98,Standard,Debit Card,No,March,2025
+1822,2025-10-04,Sneha,Delhi,Delhi,Furniture,Desk,5,14963,1612,73203,9358.41,Express,Cash,Yes,October,2025
+1823,2025-08-26,Manoj,Ahmedabad,Gujarat,Electronics,Tablet,1,41839,2444,39395,6218.75,Standard,Debit Card,No,August,2025
+1824,2025-07-25,Suresh,Bengaluru,Karnataka,Electronics,Monitor,8,14446,2106,113462,31505.24,Express,UPI,No,July,2025
+1825,2025-01-04,Arjun,Delhi,Delhi,Electronics,Monitor,7,26030,1754,180456,49856.84,Same Day,Debit Card,No,January,2025
+1826,2025-08-13,Pooja,Hyderabad,Telangana,Electronics,Tablet,7,1880,101,13059,1362.66,Express,UPI,No,August,2025
+1827,2025-07-22,Ramesh,Pune,Maharashtra,Electronics,Mobile,4,32911,3449,128195,24048.73,Express,Credit Card,No,July,2025
+1828,2025-07-24,Divya,Kolkata,West Bengal,Electronics,Laptop,2,53451,1274,105628,16446.97,Standard,Credit Card,Yes,July,2025
+1829,2025-12-14,Meena,Kolkata,West Bengal,Office Supplies,Printer,1,4762,288,4474,836.21,Express,Credit Card,No,December,2025
+1830,2025-03-20,Divya,Hyderabad,Telangana,Electronics,Tablet,2,58134,4052,112216,25427.33,Express,Credit Card,No,March,2025
+1831,2025-12-28,Sneha,Jaipur,Rajasthan,Office Supplies,Notebook,4,10324,1299,39997,4508.45,Standard,Credit Card,No,December,2025
+1832,2025-01-20,Asha,Chennai,Tamil Nadu,Electronics,Monitor,1,41900,417,41483,6789.84,Same Day,Debit Card,No,January,2025
+1833,2025-04-24,Meena,Kolkata,West Bengal,Furniture,Chair,9,4385,112,39353,5479.28,Express,Debit Card,No,April,2025
+1834,2025-05-07,Meena,Bengaluru,Karnataka,Electronics,Laptop,1,4916,292,4624,850.14,Same Day,UPI,No,May,2025
+1835,2025-04-05,Asha,Ahmedabad,Gujarat,Furniture,Sofa,5,7349,27,36718,8454.38,Standard,Debit Card,No,April,2025
+1836,2025-07-05,Swathi,Jaipur,Rajasthan,Office Supplies,Pen,4,3461,393,13451,1334.22,Standard,Credit Card,No,July,2025
+1837,2025-03-03,Anita,Kochi,Kerala,Office Supplies,Notebook,4,1636,19,6525,1873.98,Same Day,Debit Card,No,March,2025
+1838,2025-08-31,Ravi,Jaipur,Rajasthan,Office Supplies,Notebook,1,6871,517,6354,1754.65,Same Day,Debit Card,No,August,2025
+1839,2025-08-18,Sneha,Kolkata,West Bengal,Electronics,Monitor,7,35825,179,250596,29251.0,Express,Credit Card,No,August,2025
+1840,2025-01-24,Swathi,Bengaluru,Karnataka,Office Supplies,Notebook,7,14278,2103,97843,28740.25,Standard,Net Banking,No,January,2025
+1841,2025-07-16,Naveen,Kolkata,West Bengal,Furniture,Cupboard,5,13062,327,64983,13374.64,Same Day,UPI,No,July,2025
+1842,2025-08-22,Divya,Jaipur,Rajasthan,Furniture,Sofa,4,18597,487,73901,8694.01,Standard,Cash,No,August,2025
+1843,2025-05-30,Anita,Hyderabad,Telangana,Furniture,Table,5,4376,254,21626,6438.02,Standard,Cash,No,May,2025
+1844,2025-01-01,Suresh,Kochi,Kerala,Furniture,Sofa,2,36997,1094,72900,12381.0,Same Day,Debit Card,No,January,2025
+1845,2025-01-30,Rahul,Pune,Maharashtra,Electronics,Mouse,5,13082,1100,64310,14444.66,Same Day,UPI,No,January,2025
+1846,2025-12-01,Asha,Kochi,Kerala,Office Supplies,Notebook,8,4423,208,35176,7315.41,Express,Credit Card,No,December,2025
+1847,2025-04-29,Ramesh,Pune,Maharashtra,Electronics,Monitor,2,34003,1515,66491,17249.86,Standard,Credit Card,No,April,2025
+1848,2025-09-09,Priya,Delhi,Delhi,Electronics,Tablet,3,59515,6458,172087,39790.08,Standard,UPI,No,September,2025
+1849,2025-02-06,Ramesh,Chennai,Tamil Nadu,Furniture,Bed,7,35522,96,248558,52874.39,Express,Net Banking,Yes,February,2025
+1850,2025-02-26,Rahul,Bengaluru,Karnataka,Electronics,Mobile,2,19041,2456,35626,2955.86,Standard,UPI,No,February,2025
+1851,2025-06-23,Kiran,Chennai,Tamil Nadu,Electronics,Monitor,10,59983,2672,597158,88155.27,Express,Credit Card,No,June,2025
+1852,2025-01-29,Naveen,Delhi,Delhi,Office Supplies,Printer,2,1704,151,3257,334.05,Express,Credit Card,Yes,January,2025
+1853,2025-04-25,Rahul,Chennai,Tamil Nadu,Furniture,Desk,3,19798,2803,56591,9317.35,Same Day,UPI,No,April,2025
+1854,2025-03-28,Sneha,Chennai,Tamil Nadu,Electronics,Tablet,6,6499,369,38625,10935.91,Standard,UPI,No,March,2025
+1855,2025-03-19,Priya,Kolkata,West Bengal,Office Supplies,Pen,10,2481,341,24469,5656.63,Same Day,Debit Card,No,March,2025
+1856,2025-02-23,Asha,Ahmedabad,Gujarat,Office Supplies,Pen,5,12944,4,64716,17445.95,Standard,Credit Card,No,February,2025
+1857,2025-03-17,Kavya,Ahmedabad,Gujarat,Office Supplies,Pen,2,7023,570,13476,1506.98,Express,Credit Card,No,March,2025
+1858,2025-07-17,Suresh,Pune,Maharashtra,Furniture,Desk,8,28128,2731,222293,24543.08,Same Day,Credit Card,No,July,2025
+1859,2025-08-03,Naveen,Ahmedabad,Gujarat,Office Supplies,Printer,8,13477,471,107345,17670.92,Same Day,Net Banking,No,August,2025
+1860,2025-10-23,Deepa,Mumbai,Maharashtra,Electronics,Tablet,1,14822,1941,12881,3744.19,Standard,UPI,No,October,2025
+1861,2025-07-04,Arjun,Delhi,Delhi,Furniture,Table,9,16892,919,151109,13945.92,Standard,UPI,No,July,2025
+1862,2025-07-13,Rahul,Kolkata,West Bengal,Furniture,Chair,2,39116,3906,74326,19639.62,Standard,UPI,No,July,2025
+1863,2025-07-07,Arjun,Mumbai,Maharashtra,Electronics,Laptop,1,38801,1494,37307,6840.17,Standard,Cash,No,July,2025
+1864,2025-08-29,Ramesh,Pune,Maharashtra,Furniture,Bed,1,8291,122,8169,2237.12,Standard,Cash,No,August,2025
+1865,2025-09-15,Priya,Bengaluru,Karnataka,Furniture,Desk,8,17911,2055,141233,20807.5,Standard,Net Banking,No,September,2025
+1866,2025-05-20,Kiran,Jaipur,Rajasthan,Furniture,Table,4,4669,401,18275,2200.54,Same Day,Cash,No,May,2025
+1867,2025-02-09,Pooja,Ahmedabad,Gujarat,Furniture,Bed,7,25934,223,181315,46549.84,Same Day,Net Banking,No,February,2025
+1868,2025-05-19,Sneha,Mumbai,Maharashtra,Electronics,Tablet,10,52539,1962,523428,74371.54,Same Day,UPI,No,May,2025
+1869,2025-04-19,Manoj,Bengaluru,Karnataka,Furniture,Table,9,3121,137,27952,2759.1,Same Day,Cash,Yes,April,2025
+1870,2025-10-16,Ajay,Bengaluru,Karnataka,Electronics,Tablet,2,21724,3078,40370,5737.73,Express,Cash,No,October,2025
+1871,2025-06-11,Kavya,Pune,Maharashtra,Electronics,Mouse,2,23213,3036,43390,8278.26,Same Day,Credit Card,Yes,June,2025
+1872,2025-10-28,Kavya,Ahmedabad,Gujarat,Office Supplies,Notebook,5,11200,948,55052,5357.97,Same Day,UPI,No,October,2025
+1873,2025-04-21,Arjun,Hyderabad,Telangana,Office Supplies,Printer,10,12613,699,125431,22382.62,Standard,Debit Card,No,April,2025
+1874,2025-07-04,Manoj,Kolkata,West Bengal,Electronics,Mouse,7,17170,2485,117705,11358.49,Standard,Cash,No,July,2025
+1875,2025-02-19,Rahul,Hyderabad,Telangana,Furniture,Cupboard,2,7167,642,13692,1606.59,Express,Credit Card,No,February,2025
+1876,2025-05-24,Swathi,Pune,Maharashtra,Furniture,Chair,2,31195,3876,58514,17277.22,Express,Credit Card,No,May,2025
+1877,2025-10-19,Ajay,Bengaluru,Karnataka,Furniture,Sofa,7,9453,751,65420,12609.41,Same Day,Debit Card,No,October,2025
+1878,2025-02-12,Ramesh,Jaipur,Rajasthan,Furniture,Sofa,1,4739,250,4489,1050.17,Same Day,UPI,No,February,2025
+1879,2025-02-23,Vinay,Kolkata,West Bengal,Electronics,Keyboard,7,57456,6360,395832,107790.97,Same Day,UPI,No,February,2025
+1880,2025-08-27,Pooja,Jaipur,Rajasthan,Furniture,Chair,2,8100,887,15313,1897.03,Express,UPI,No,August,2025
+1881,2025-06-25,Manoj,Ahmedabad,Gujarat,Electronics,Mouse,8,8992,78,71858,14365.7,Express,Credit Card,No,June,2025
+1882,2025-06-13,Swathi,Bengaluru,Karnataka,Office Supplies,Pen,1,12956,880,12076,3565.84,Standard,UPI,No,June,2025
+1883,2025-01-12,Ramesh,Delhi,Delhi,Furniture,Bed,3,10288,560,30304,5124.86,Express,Net Banking,No,January,2025
+1884,2025-09-26,Ravi,Delhi,Delhi,Electronics,Headphones,1,7558,608,6950,807.57,Express,Net Banking,No,September,2025
+1885,2025-09-01,Naveen,Hyderabad,Telangana,Office Supplies,Pen,6,6395,842,37528,3084.24,Same Day,Credit Card,No,September,2025
+1886,2025-12-08,Swathi,Kochi,Kerala,Electronics,Tablet,6,2429,234,14340,4093.21,Express,Debit Card,No,December,2025
+1887,2025-12-12,Ramesh,Delhi,Delhi,Office Supplies,Printer,1,10412,920,9492,2093.57,Same Day,UPI,Yes,December,2025
+1888,2025-04-22,Ravi,Kolkata,West Bengal,Office Supplies,Printer,3,3561,356,10327,1302.73,Standard,Cash,Yes,April,2025
+1889,2025-07-09,Suresh,Bengaluru,Karnataka,Furniture,Sofa,9,9175,1022,81553,18166.79,Express,Net Banking,No,July,2025
+1890,2025-06-30,Suresh,Jaipur,Rajasthan,Furniture,Cupboard,6,12522,877,74255,12035.75,Same Day,Cash,No,June,2025
+1891,2025-10-05,Ramesh,Kolkata,West Bengal,Furniture,Bed,7,19562,2541,134393,38481.87,Standard,UPI,No,October,2025
+1892,2025-02-15,Rahul,Kochi,Kerala,Furniture,Chair,8,36699,5189,288403,51250.0,Same Day,UPI,No,February,2025
+1893,2025-08-04,Ravi,Chennai,Tamil Nadu,Furniture,Cupboard,7,13816,1923,94789,27405.52,Express,Net Banking,No,August,2025
+1894,2025-11-27,Kavya,Bengaluru,Karnataka,Furniture,Table,9,18538,2697,164145,22683.16,Express,Credit Card,Yes,November,2025
+1895,2025-08-01,Anita,Bengaluru,Karnataka,Electronics,Mobile,6,56600,5201,334399,51403.74,Same Day,Net Banking,No,August,2025
+1896,2025-10-12,Kavya,Chennai,Tamil Nadu,Office Supplies,Printer,7,13149,1908,90135,18669.46,Standard,Net Banking,No,October,2025
+1897,2025-07-26,Meena,Jaipur,Rajasthan,Electronics,Monitor,4,8025,242,31858,6974.26,Express,Debit Card,No,July,2025
+1898,2025-03-23,Meena,Chennai,Tamil Nadu,Electronics,Laptop,1,30166,1253,28913,2489.99,Same Day,Cash,No,March,2025
+1899,2025-10-20,Kavya,Bengaluru,Karnataka,Office Supplies,Printer,3,3076,122,9106,2035.69,Standard,Debit Card,No,October,2025
+1900,2025-10-02,Deepa,Kolkata,West Bengal,Furniture,Bed,1,6437,642,5795,493.1,Same Day,UPI,No,October,2025
+1901,2025-08-24,Manoj,Mumbai,Maharashtra,Electronics,Mobile,5,18670,316,93034,17558.67,Express,Credit Card,No,August,2025
+1902,2025-02-21,Ajay,Bengaluru,Karnataka,Furniture,Chair,8,6001,703,47305,8154.42,Express,Net Banking,No,February,2025
+1903,2025-04-03,Vinay,Bengaluru,Karnataka,Electronics,Mouse,10,42867,2808,425862,127172.06,Express,Cash,No,April,2025
+1904,2025-10-07,Rahul,Hyderabad,Telangana,Office Supplies,Printer,5,9950,60,49690,9834.14,Same Day,Cash,No,October,2025
+1905,2025-04-21,Suresh,Mumbai,Maharashtra,Electronics,Laptop,6,10580,1490,61990,14391.13,Standard,Debit Card,No,April,2025
+1906,2025-09-04,Ravi,Mumbai,Maharashtra,Furniture,Bed,9,20288,2030,180562,31766.93,Express,Credit Card,No,September,2025
+1907,2025-03-30,Ravi,Delhi,Delhi,Furniture,Chair,10,39507,1357,393713,100279.45,Same Day,Net Banking,No,March,2025
+1908,2025-08-17,Ramesh,Kochi,Kerala,Office Supplies,Pen,6,9969,784,59030,10297.72,Same Day,Debit Card,No,August,2025
+1909,2025-11-20,Kiran,Ahmedabad,Gujarat,Electronics,Laptop,9,18084,1202,161554,34387.42,Same Day,Cash,No,November,2025
+1910,2025-07-23,Rahul,Mumbai,Maharashtra,Electronics,Headphones,6,29640,2009,175831,16876.41,Same Day,Debit Card,No,July,2025
+1911,2025-03-16,Meena,Mumbai,Maharashtra,Electronics,Tablet,1,48476,3812,44664,9149.12,Express,Credit Card,No,March,2025
+1912,2025-02-03,Kavya,Delhi,Delhi,Office Supplies,Notebook,9,9210,569,82321,19557.69,Same Day,UPI,No,February,2025
+1913,2025-11-27,Ramesh,Kolkata,West Bengal,Furniture,Sofa,4,4254,505,16511,3132.19,Express,Net Banking,No,November,2025
+1914,2025-03-05,Pooja,Hyderabad,Telangana,Office Supplies,Pen,10,9463,43,94587,13498.33,Same Day,Cash,Yes,March,2025
+1915,2025-08-25,Vinay,Hyderabad,Telangana,Furniture,Chair,9,3563,16,32051,3053.82,Standard,Net Banking,No,August,2025
+1916,2025-05-21,Meena,Pune,Maharashtra,Furniture,Chair,9,21524,2508,191208,17276.79,Express,Net Banking,No,May,2025
+1917,2025-11-25,Sneha,Pune,Maharashtra,Office Supplies,Notebook,1,13544,21,13523,1494.58,Express,Net Banking,No,November,2025
+1918,2025-03-29,Kiran,Chennai,Tamil Nadu,Office Supplies,Pen,9,4274,44,38422,4010.37,Express,UPI,No,March,2025
+1919,2025-06-18,Manoj,Kolkata,West Bengal,Furniture,Bed,3,39237,982,116729,12581.46,Standard,Cash,No,June,2025
+1920,2025-11-23,Pooja,Mumbai,Maharashtra,Office Supplies,Printer,4,10854,1003,42413,12503.22,Express,Net Banking,No,November,2025
+1921,2025-02-17,Asha,Delhi,Delhi,Office Supplies,Notebook,6,10824,1325,63619,15380.47,Standard,UPI,No,February,2025
+1922,2025-09-11,Anita,Chennai,Tamil Nadu,Electronics,Mouse,4,32180,3994,124726,12846.48,Standard,Cash,No,September,2025
+1923,2025-09-21,Meena,Delhi,Delhi,Office Supplies,Pen,3,1751,66,5187,664.62,Express,Net Banking,No,September,2025
+1924,2025-11-14,Divya,Chennai,Tamil Nadu,Furniture,Table,2,28727,2516,54938,15895.15,Same Day,UPI,No,November,2025
+1925,2025-08-25,Sneha,Mumbai,Maharashtra,Electronics,Laptop,8,13757,1950,108106,24390.31,Express,Debit Card,No,August,2025
+1926,2025-03-02,Naveen,Mumbai,Maharashtra,Furniture,Desk,4,27013,1764,106288,20380.08,Standard,Net Banking,No,March,2025
+1927,2025-07-09,Sneha,Bengaluru,Karnataka,Office Supplies,Pen,7,3123,206,21655,2573.95,Express,Cash,No,July,2025
+1928,2025-09-10,Divya,Kolkata,West Bengal,Electronics,Mouse,1,43858,1798,42060,4430.66,Standard,Cash,No,September,2025
+1929,2025-05-03,Kiran,Jaipur,Rajasthan,Electronics,Tablet,4,59342,6437,230931,23621.23,Same Day,Debit Card,No,May,2025
+1930,2025-04-16,Priya,Chennai,Tamil Nadu,Furniture,Bed,5,19872,12,99348,10007.66,Same Day,Cash,No,April,2025
+1931,2025-06-06,Deepa,Hyderabad,Telangana,Furniture,Bed,2,13277,1842,24712,4451.81,Standard,Net Banking,No,June,2025
+1932,2025-06-21,Rahul,Hyderabad,Telangana,Furniture,Chair,3,1637,90,4821,1414.0,Same Day,UPI,No,June,2025
+1933,2025-05-07,Ajay,Mumbai,Maharashtra,Electronics,Headphones,1,38676,1870,36806,7197.75,Standard,Credit Card,No,May,2025
+1934,2025-02-21,Vinay,Pune,Maharashtra,Furniture,Desk,6,17865,1992,105198,14283.59,Express,UPI,No,February,2025
+1935,2025-06-04,Meena,Jaipur,Rajasthan,Office Supplies,Printer,8,11255,1063,88977,21372.94,Standard,Credit Card,No,June,2025
+1936,2025-04-23,Arjun,Pune,Maharashtra,Furniture,Chair,4,29227,1690,115218,28085.58,Standard,Net Banking,No,April,2025
+1937,2025-05-21,Naveen,Ahmedabad,Gujarat,Office Supplies,Notebook,5,14568,1356,71484,11868.19,Express,Debit Card,No,May,2025
+1938,2025-04-08,Anita,Kochi,Kerala,Office Supplies,Printer,6,7121,931,41795,8554.0,Express,Debit Card,No,April,2025
+1939,2025-01-05,Ajay,Hyderabad,Telangana,Furniture,Bed,3,19991,2286,57687,13045.94,Express,Net Banking,No,January,2025
+1940,2025-02-03,Vinay,Bengaluru,Karnataka,Furniture,Chair,4,39867,435,159033,29809.24,Standard,Net Banking,No,February,2025
+1941,2025-12-05,Rahul,Bengaluru,Karnataka,Furniture,Table,6,19564,2056,115328,26107.0,Same Day,Credit Card,No,December,2025
+1942,2025-05-19,Arjun,Chennai,Tamil Nadu,Furniture,Cupboard,2,15343,1938,28748,8200.24,Standard,Net Banking,No,May,2025
+1943,2025-07-24,Sneha,Delhi,Delhi,Furniture,Cupboard,5,37956,5561,184219,50237.47,Same Day,Credit Card,No,July,2025
+1944,2025-05-09,Arjun,Kolkata,West Bengal,Office Supplies,Notebook,5,4891,580,23875,6779.69,Express,Cash,No,May,2025
+1945,2025-07-12,Ramesh,Mumbai,Maharashtra,Electronics,Keyboard,8,46990,5612,370308,87678.44,Express,Debit Card,No,July,2025
+1946,2025-08-27,Ramesh,Kolkata,West Bengal,Furniture,Chair,9,28585,1151,256114,55153.09,Express,Credit Card,No,August,2025
+1947,2025-09-20,Suresh,Hyderabad,Telangana,Office Supplies,Printer,10,897,100,8870,955.35,Same Day,UPI,No,September,2025
+1948,2025-09-23,Pooja,Bengaluru,Karnataka,Electronics,Laptop,5,55887,1595,277840,72468.13,Same Day,Net Banking,No,September,2025
+1949,2025-02-01,Sneha,Kochi,Kerala,Office Supplies,Printer,1,8478,295,8183,1666.47,Express,Credit Card,No,February,2025
+1950,2025-12-12,Arjun,Delhi,Delhi,Office Supplies,Pen,1,10238,1408,8830,1096.28,Standard,UPI,No,December,2025
+1951,2025-11-06,Sneha,Jaipur,Rajasthan,Electronics,Mobile,4,8289,1035,32121,5705.96,Standard,UPI,No,November,2025
+1952,2025-07-27,Ajay,Hyderabad,Telangana,Electronics,Headphones,9,18557,2695,164318,35455.7,Express,Credit Card,Yes,July,2025
+1953,2025-04-05,Arjun,Chennai,Tamil Nadu,Electronics,Keyboard,9,14630,1187,130483,18747.64,Standard,Cash,No,April,2025
+1954,2025-07-08,Asha,Kolkata,West Bengal,Furniture,Bed,2,28321,3480,53162,5985.86,Express,Net Banking,No,July,2025
+1955,2025-10-16,Kavya,Bengaluru,Karnataka,Office Supplies,Pen,1,718,45,673,196.39,Express,Net Banking,No,October,2025
+1956,2025-01-05,Priya,Pune,Maharashtra,Office Supplies,Printer,4,6419,525,25151,2359.38,Same Day,Credit Card,No,January,2025
+1957,2025-12-02,Swathi,Pune,Maharashtra,Furniture,Bed,3,20852,279,62277,17534.41,Same Day,Net Banking,No,December,2025
+1958,2025-08-30,Manoj,Hyderabad,Telangana,Office Supplies,Printer,9,4267,132,38271,8936.63,Same Day,Cash,No,August,2025
+1959,2025-10-27,Manoj,Kolkata,West Bengal,Electronics,Laptop,1,57338,1581,55757,12621.01,Express,Net Banking,No,October,2025
+1960,2025-04-29,Deepa,Mumbai,Maharashtra,Electronics,Mouse,7,51033,507,356724,76559.68,Standard,UPI,No,April,2025
+1961,2025-08-15,Suresh,Kochi,Kerala,Office Supplies,Notebook,3,11467,920,33481,5460.03,Same Day,Cash,No,August,2025
+1962,2025-04-13,Ravi,Delhi,Delhi,Furniture,Desk,5,14185,663,70262,12330.55,Same Day,Credit Card,No,April,2025
+1963,2025-10-26,Rahul,Mumbai,Maharashtra,Electronics,Laptop,3,1843,208,5321,1090.94,Standard,Debit Card,No,October,2025
+1964,2025-12-16,Divya,Ahmedabad,Gujarat,Electronics,Headphones,4,38879,2884,152632,24180.99,Same Day,Credit Card,No,December,2025
+1965,2025-08-13,Ramesh,Kolkata,West Bengal,Electronics,Keyboard,2,9835,206,19464,2062.09,Standard,UPI,No,August,2025
+1966,2025-10-04,Meena,Bengaluru,Karnataka,Electronics,Headphones,5,55773,5863,273002,25921.44,Standard,Debit Card,No,October,2025
+1967,2025-10-01,Swathi,Chennai,Tamil Nadu,Office Supplies,Printer,9,10155,116,91279,18265.58,Standard,Cash,No,October,2025
+1968,2025-05-15,Rahul,Bengaluru,Karnataka,Furniture,Desk,5,22924,3132,111488,10375.77,Standard,Cash,No,May,2025
+1969,2025-12-06,Anita,Chennai,Tamil Nadu,Furniture,Chair,10,3317,36,33134,9575.05,Same Day,Cash,No,December,2025
+1970,2025-10-10,Ajay,Hyderabad,Telangana,Furniture,Bed,1,3333,259,3074,398.25,Express,Net Banking,No,October,2025
+1971,2025-06-05,Deepa,Bengaluru,Karnataka,Electronics,Laptop,4,36508,148,145884,29402.79,Standard,Net Banking,No,June,2025
+1972,2025-12-23,Arjun,Kolkata,West Bengal,Office Supplies,Pen,9,7195,241,64514,17894.4,Express,Debit Card,No,December,2025
+1973,2025-06-25,Ramesh,Bengaluru,Karnataka,Electronics,Mobile,2,40075,3383,76767,18765.28,Same Day,Cash,Yes,June,2025
+1974,2025-01-08,Deepa,Bengaluru,Karnataka,Electronics,Laptop,3,30241,358,90365,13474.12,Same Day,Credit Card,No,January,2025
+1975,2025-03-08,Manoj,Kolkata,West Bengal,Furniture,Bed,2,6033,256,11810,3382.87,Standard,Net Banking,No,March,2025
+1976,2025-04-23,Pooja,Delhi,Delhi,Furniture,Cupboard,5,17004,1095,83925,12601.25,Same Day,Cash,No,April,2025
+1977,2025-01-28,Suresh,Kolkata,West Bengal,Office Supplies,Printer,8,3355,466,26374,2905.6,Same Day,Credit Card,No,January,2025
+1978,2025-10-11,Ravi,Mumbai,Maharashtra,Furniture,Bed,3,16407,1803,47418,10573.26,Express,UPI,Yes,October,2025
+1979,2025-09-13,Anita,Delhi,Delhi,Furniture,Cupboard,7,6537,285,45474,12187.32,Express,Net Banking,Yes,September,2025
+1980,2025-07-15,Kavya,Ahmedabad,Gujarat,Electronics,Mobile,4,26359,1765,103671,20438.55,Same Day,Debit Card,Yes,July,2025
+1981,2025-10-05,Suresh,Bengaluru,Karnataka,Office Supplies,Pen,5,3567,28,17807,2760.22,Same Day,Net Banking,No,October,2025
+1982,2025-01-30,Sneha,Jaipur,Rajasthan,Furniture,Bed,5,36046,3472,176758,36407.3,Same Day,Cash,No,January,2025
+1983,2025-03-25,Kavya,Ahmedabad,Gujarat,Office Supplies,Notebook,3,13120,1397,37963,10979.39,Standard,Credit Card,No,March,2025
+1984,2025-06-01,Meena,Kochi,Kerala,Furniture,Chair,10,24704,2700,244340,33013.49,Same Day,Cash,Yes,June,2025
+1985,2025-03-05,Vinay,Kochi,Kerala,Office Supplies,Pen,5,7291,947,35508,2975.52,Standard,Net Banking,Yes,March,2025
+1986,2025-07-03,Ajay,Jaipur,Rajasthan,Electronics,Monitor,1,39482,4999,34483,6942.07,Standard,Net Banking,No,July,2025
+1987,2025-05-13,Asha,Delhi,Delhi,Furniture,Table,4,12435,1784,47956,10356.04,Standard,Credit Card,No,May,2025
+1988,2025-12-02,Anita,Hyderabad,Telangana,Office Supplies,Printer,8,707,70,5586,1328.46,Standard,Debit Card,No,December,2025
+1989,2025-01-09,Suresh,Jaipur,Rajasthan,Office Supplies,Notebook,10,1808,39,18041,3455.33,Standard,Cash,No,January,2025
+1990,2025-05-02,Ravi,Pune,Maharashtra,Office Supplies,Pen,7,14369,1159,99424,11083.54,Express,Cash,No,May,2025
+1991,2025-06-21,Ramesh,Pune,Maharashtra,Furniture,Sofa,10,11506,91,114969,16554.61,Standard,Cash,Yes,June,2025
+1992,2025-02-24,Manoj,Chennai,Tamil Nadu,Furniture,Cupboard,9,39108,2818,349154,100132.75,Express,Cash,Yes,February,2025
+1993,2025-12-03,Arjun,Kolkata,West Bengal,Office Supplies,Notebook,2,8269,1176,15362,3359.23,Same Day,Net Banking,No,December,2025
+1994,2025-03-04,Divya,Bengaluru,Karnataka,Office Supplies,Pen,9,5212,275,46633,5731.44,Same Day,Debit Card,No,March,2025
+1995,2025-06-18,Deepa,Pune,Maharashtra,Electronics,Monitor,6,50533,1974,301224,53588.25,Express,Debit Card,No,June,2025
+1996,2025-06-30,Naveen,Jaipur,Rajasthan,Electronics,Tablet,8,41163,3431,325873,42542.04,Standard,Cash,No,June,2025
+1997,2025-07-28,Swathi,Hyderabad,Telangana,Office Supplies,Pen,5,1952,41,9719,1650.97,Same Day,Credit Card,No,July,2025
+1998,2025-09-11,Ravi,Hyderabad,Telangana,Furniture,Chair,3,28435,3849,81456,19828.66,Standard,UPI,No,September,2025
+1999,2025-01-13,Priya,Mumbai,Maharashtra,Electronics,Keyboard,9,26935,522,241893,40761.35,Same Day,Credit Card,No,January,2025
+2000,2025-03-02,Meena,Pune,Maharashtra,Office Supplies,Printer,10,1228,90,12190,3522.69,Express,Net Banking,No,March,2025
